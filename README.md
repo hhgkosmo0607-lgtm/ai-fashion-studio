@@ -1,7 +1,7 @@
 # AI Fashion Studio — 내 옷장 코디
 
 내 옷장 사진만 등록하면 매일 아침 날씨에 맞는 코디를 골라 주고, "이 옷 하나를 사면 새 코디가 몇 개 생기는지"로 살 만한 옷을 알려 주는 휴대폰 앱 (서버 `backend/`, 앱 `mobile/`).
-코디는 AI에 매번 묻지 않고 규칙 엔진이 고른다: [docs/STYLE-RULES.md](docs/STYLE-RULES.md). 방향과 진행은 [docs/PLAN-CLOSET.md](docs/PLAN-CLOSET.md), 소개는 [docs/applications/사업계획서.md](docs/applications/사업계획서.md).
+코디는 AI에 매번 묻지 않고 규칙 엔진이 고른다: [docs/STYLE-RULES.md](docs/STYLE-RULES.md). 방향과 진행은 [docs/PLAN-CLOSET.md](docs/PLAN-CLOSET.md), 소개는 [docs/applications/사업계획서.md](docs/applications/사업계획서.md). 시연 영상과 화면: [docs/applications/demo/](docs/applications/demo/).
 
 아래는 2026-11-29 방향 전환 전에 만든 기능이다 (메뉴에서 숨겼고 코드는 남아 있다).
 
