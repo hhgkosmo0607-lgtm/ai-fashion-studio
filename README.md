@@ -1,7 +1,57 @@
 # AI Fashion Studio — 내 옷장 코디
 
-내 옷장 사진만 등록하면 매일 아침 날씨에 맞는 코디를 골라 주고, "이 옷 하나를 사면 새 코디가 몇 개 생기는지"로 살 만한 옷을 알려 주는 휴대폰 앱 (서버 `backend/`, 앱 `mobile/`).
-코디는 AI에 매번 묻지 않고 규칙 엔진이 고른다: [docs/STYLE-RULES.md](docs/STYLE-RULES.md). 방향과 진행은 [docs/PLAN-CLOSET.md](docs/PLAN-CLOSET.md), 소개는 [docs/applications/사업계획서.md](docs/applications/사업계획서.md). 시연 영상과 화면: [docs/applications/demo/](docs/applications/demo/).
+내 옷장 사진만 등록하면 매일 아침 날씨에 맞는 코디를 골라 주고, "이 옷 하나를 사면 새 코디가 몇 개 생기는지"로 살 만한 옷을 알려 주는 휴대폰 앱입니다. 1인 개발, MVP 단계입니다 (2026-11-30 기준).
+
+## 먼저 볼 것
+
+| 무엇 | 어디 |
+|---|---|
+| 시연 영상 (약 35초)과 화면 9장 | [docs/applications/demo/](docs/applications/demo/) |
+| 사업계획서 | [docs/applications/사업계획서.md](docs/applications/사업계획서.md) |
+| 코디 규칙 엔진 설명 | [docs/STYLE-RULES.md](docs/STYLE-RULES.md) |
+| 제품 방향과 진행 | [docs/PLAN-CLOSET.md](docs/PLAN-CLOSET.md) |
+
+## 화면
+
+| 옷 등록 · AI 분석 | 오늘 입을 옷 | 오늘 살 만한 것 | 이걸 사면 |
+|---|---|---|---|
+| <img src="docs/applications/demo/02_closet_analysis.jpg" width="200"> | <img src="docs/applications/demo/05_today_look.jpg" width="200"> | <img src="docs/applications/demo/06_pick.jpg" width="200"> | <img src="docs/applications/demo/09_looks_buy.jpg" width="200"> |
+
+시연에 쓴 옷 사진은 Unsplash의 무료 사진입니다.
+
+## 무엇을 하나
+
+- **옷 등록**: 옷 사진을 AI가 읽어 종류·색·소재·무늬·핏·기장 같은 속성으로 바꾸고, 사용자가 확인·수정합니다
+- **오늘 입을 옷** (매일 아침): 내 옷만으로, 오늘 날씨와 최근 입은 기록에 맞춰 고릅니다
+- **코디 짜기**: 옷 하나를 기준으로, 상황 (출근·면접·하객 등)에 맞춰 짭니다
+- **살 만한 것**: 사면 좋은 코디가 여러 개 새로 생기는 옷만 알려 줍니다
+
+## AI를 어디에 쓰나
+
+| 단계 | 방식 |
+|---|---|
+| 옷 사진 분석 | AI (이미지 입력). 옷 한 벌에 1회 |
+| 코디 고르기 (오늘 입을 옷, 코디 짜기, 살 만한 것) | **AI 호출 없음.** 규칙 엔진 |
+| 규칙이 읽을 수 없는 요청 글 | AI. 그런 글이 있을 때만 |
+| 입혀 보기 사진 (사람이 입은 모습) | 이미지 AI. 요청할 때만. **계획 단계, 아직 없음** |
+
+규칙 엔진은 색채학 (CIELAB·CIEDE2000), 실루엣·비율, 드레스코드 격식, 소재·무늬 섞기, 기온별 보온 (ASHRAE clo 값)을 금지 규칙과 점수로 옮긴 것입니다. 같은 옷장·같은 날씨면 같은 답이 나오고, 추천 이유를 한 줄로 보여 줍니다.
+
+## 지금 상태
+
+| 항목 | 값 |
+|---|---|
+| 서버 | Java 25, Spring Boot 4, PostgreSQL (`backend/`) |
+| 앱 | Expo (React Native), iPhone·안드로이드 공용 (`mobile/`) |
+| 백엔드 자동 테스트 | 620여 개 |
+| 규칙 엔진 시험 | 출처를 확인한 코디 공식 102개 중 70.6% 통과, 나쁜 코디 반례 43개 중 83.7% 거름 |
+| 아직 안 한 것 | 실제 휴대폰 확인, 클라우드 서버 이전, OpenAI API 연결 (지금은 개인 구독으로 시험), 입혀 보기 |
+
+이 저장소는 2026-11-30의 코드와 문서를 그대로 옮긴 사본입니다.
+
+---
+
+## 개발자용
 
 아래는 2026-11-29 방향 전환 전에 만든 기능이다 (메뉴에서 숨겼고 코드는 남아 있다).
 
