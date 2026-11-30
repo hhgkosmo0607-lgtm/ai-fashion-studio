@@ -1,0 +1,559 @@
+# Base formality of a sub-type, 1 athletic … 5 formal - docs/style-rules/research/formality-texture-pattern.md T1. SR-2.
+# evening = the ★ EVENING_FORMAL mark. Keywords are lower-case substrings of the sub-type, longest first.
+# A garment is looked up in its own slots first (TOP: TOP + MID; OUTER: OUTER + MID; ACCESSORY: ACCESSORY + SCARF +
+# EYEWEAR), then in every slot; keyword * is the slot's fallback (FRM-01).
+# Set-only values (수트자켓, 정장바지 4.5 "set only, else blazer 4") use the non-set value: we cannot tell a set yet.
+# Rows under "est" are not in T1: English words for T1 entries and plain words (shirt, jeans, coat) set to the
+# nearest T1 value.
+slot,keyword,formality,evening
+OUTER,턱시도,5,true
+OUTER,tuxedo,5,true
+OUTER,수트자켓,4,false
+OUTER,정장자켓,4,false
+OUTER,suit jacket,4,false
+OUTER,블레이저,4,false
+OUTER,blazer,4,false
+OUTER,스포츠코트,3.5,false
+OUTER,sport coat,3.5,false
+OUTER,트위드자켓,3.5,false
+OUTER,트위드 자켓,3.5,false
+OUTER,tweed jacket,3.5,false
+OUTER,언컨,3.5,false
+OUTER,unstructured,3.5,false
+OUTER,체스터필드,4.5,false
+OUTER,chesterfield,4.5,false
+OUTER,오버코트,4.5,false
+OUTER,overcoat,4.5,false
+OUTER,울코트,4.5,false
+OUTER,wool coat,4.5,false
+OUTER,발마칸,4,false
+OUTER,balmacaan,4,false
+OUTER,mac coat,4,false
+OUTER,트렌치,4,false
+OUTER,trench,4,false
+OUTER,피코트,3.5,false
+OUTER,pea coat,3.5,false
+OUTER,peacoat,3.5,false
+OUTER,더플,3,false
+OUTER,duffle,3,false
+OUTER,duffel,3,false
+OUTER,왁스,3,false
+OUTER,waxed,3,false
+OUTER,퀼팅,3,false
+OUTER,quilted,3,false
+OUTER,스웨이드자켓,3,false
+OUTER,suede jacket,3,false
+OUTER,블루종,2.5,false
+OUTER,blouson,2.5,false
+OUTER,셔켓,2.5,false
+OUTER,오버셔츠,2.5,false
+OUTER,overshirt,2.5,false
+OUTER,shirt jacket,2.5,false
+OUTER,필드,2.5,false
+OUTER,field jacket,2.5,false
+OUTER,m-65,2.5,false
+OUTER,초어,2.5,false
+OUTER,chore,2.5,false
+OUTER,워크자켓,2.5,false
+OUTER,work jacket,2.5,false
+OUTER,라이더,2.5,false
+OUTER,rider,2.5,false
+OUTER,biker,2.5,false
+OUTER,레더자켓,2.5,false
+OUTER,leather jacket,2.5,false
+OUTER,봄버,2,false
+OUTER,bomber,2,false
+OUTER,ma-1,2,false
+OUTER,청자켓,2,false
+OUTER,데님자켓,2,false
+OUTER,denim jacket,2,false
+OUTER,trucker,2,false
+OUTER,바시티,2,false
+OUTER,varsity,2,false
+OUTER,스타디움,2,false
+OUTER,stadium,2,false
+OUTER,패딩,2,false
+OUTER,푸퍼,2,false
+OUTER,puffer,2,false
+OUTER,down jacket,2,false
+OUTER,파카,2,false
+OUTER,parka,2,false
+OUTER,피쉬테일,2,false
+OUTER,fishtail,2,false
+OUTER,코치자켓,1.5,false
+OUTER,coach jacket,1.5,false
+OUTER,롱패딩,1.5,false
+OUTER,long puffer,1.5,false
+OUTER,long padding,1.5,false
+OUTER,아노락,1.5,false
+OUTER,anorak,1.5,false
+OUTER,바람막이,1.5,false
+OUTER,windbreaker,1.5,false
+OUTER,플리스,1.5,false
+OUTER,후리스,1.5,false
+OUTER,fleece,1.5,false
+OUTER,트랙탑,1,false
+OUTER,track top,1,false
+OUTER,track jacket,1,false
+OUTER,져지,1,false
+MID,웨이스트코트,4,false
+MID,waistcoat,4,false
+MID,정장조끼,4,false
+MID,니트베스트,3,false
+MID,knit vest,3,false
+MID,sweater vest,3,false
+MID,가디건,3,false
+MID,cardigan,3,false
+MID,다운베스트,2,false
+MID,down vest,2,false
+MID,패딩조끼,2,false
+MID,puffer vest,2,false
+MID,플리스베스트,1.5,false
+MID,fleece vest,1.5,false
+TOP,턱시도셔츠,5,true
+TOP,tuxedo shirt,5,true
+TOP,wing collar,5,true
+TOP,드레스셔츠,4,false
+TOP,dress shirt,4,false
+TOP,와이셔츠,4,false
+TOP,실크블라우스,4,false
+TOP,silk blouse,4,false
+TOP,블라우스,3.5,false
+TOP,blouse,3.5,false
+TOP,포플린셔츠,3.5,false
+TOP,poplin,3.5,false
+TOP,파인게이지 터틀넥,3.5,false
+TOP,fine-gauge turtleneck,3.5,false
+TOP,옥스포드,3,false
+TOP,oxford,3,false
+TOP,버튼다운,3,false
+TOP,button-down,3,false
+TOP,button down,3,false
+TOP,ocbd,3,false
+TOP,린넨셔츠,3,false
+TOP,linen shirt,3,false
+TOP,폴로,3,false
+TOP,polo,3,false
+TOP,피케,3,false
+TOP,pique,3,false
+TOP,니트폴로,3,false
+TOP,knit polo,3,false
+TOP,니트,3,false
+TOP,knit,3,false
+TOP,스웨터,3,false
+TOP,sweater,3,false
+TOP,fine merino,3.5,false
+TOP,merino,3.5,false
+TOP,chunky,2.5,false
+TOP,청키,2.5,false
+TOP,케이블,2.5,false
+TOP,cable,2.5,false
+TOP,캐미솔,2.5,false
+TOP,camisole,2.5,false
+TOP,silk camisole,3,false
+TOP,실크 캐미솔,3,false
+TOP,데님셔츠,2.5,false
+TOP,denim shirt,2.5,false
+TOP,샴브레이,2.5,false
+TOP,chambray,2.5,false
+TOP,플란넬,2,false
+TOP,flannel,2,false
+TOP,체크셔츠,2,false
+TOP,check shirt,2,false
+TOP,웨스턴셔츠,2,false
+TOP,western shirt,2,false
+TOP,오픈카라,2,false
+TOP,open collar,2,false
+TOP,open-collar,2,false
+TOP,캠프칼라,2,false
+TOP,camp collar,2,false
+TOP,camp-collar,2,false
+TOP,하와이안,1.5,false
+TOP,hawaiian,1.5,false
+TOP,알로하,1.5,false
+TOP,aloha,1.5,false
+TOP,럭비,2,false
+TOP,rugby,2,false
+TOP,헨리넥,2,false
+TOP,henley,2,false
+TOP,반팔,2,false
+TOP,티셔츠,2,false
+TOP,t-shirt,2,false
+TOP,tee,2,false
+TOP,롱슬리브,2,false
+TOP,long sleeve,2,false
+TOP,long-sleeve,2,false
+TOP,그래픽,1.5,false
+TOP,graphic,1.5,false
+TOP,프린팅,1.5,false
+TOP,로고티,1.5,false
+TOP,logo tee,1.5,false
+TOP,맨투맨,1.5,false
+TOP,스웨트셔츠,1.5,false
+TOP,sweatshirt,1.5,false
+TOP,후드,1.5,false
+TOP,후디,1.5,false
+TOP,hoodie,1.5,false
+TOP,크롭탑,1.5,false
+TOP,crop top,1.5,false
+TOP,나시,1,false
+TOP,민소매,1,false
+TOP,sleeveless,1,false
+TOP,tank,1,false
+TOP,기능성,1,false
+TOP,드라이핏,1,false
+TOP,dri-fit,1,false
+BOTTOM,정장바지,4,false
+BOTTOM,suit trousers,4,false
+BOTTOM,슬랙스,4,false
+BOTTOM,slacks,4,false
+BOTTOM,드레스팬츠,4,false
+BOTTOM,dress pants,4,false
+BOTTOM,dress trousers,4,false
+BOTTOM,플란넬팬츠,4,false
+BOTTOM,flannel trousers,4,false
+BOTTOM,flannel pants,4,false
+BOTTOM,와이드슬랙스,3.5,false
+BOTTOM,wide slacks,3.5,false
+BOTTOM,핀턱,3.5,false
+BOTTOM,pin-tuck,3.5,false
+BOTTOM,pintuck,3.5,false
+BOTTOM,치노,3,false
+BOTTOM,chino,3,false
+BOTTOM,면바지,3,false
+BOTTOM,코듀로이,2.5,false
+BOTTOM,corduroy,2.5,false
+BOTTOM,생지,2.5,false
+BOTTOM,raw denim,2.5,false
+BOTTOM,진청,2.5,false
+BOTTOM,블랙진,2.5,false
+BOTTOM,black jeans,2.5,false
+BOTTOM,중청,2,false
+BOTTOM,연청,1.5,false
+BOTTOM,카펜터,2,false
+BOTTOM,carpenter,2,false
+BOTTOM,페인터,2,false
+BOTTOM,painter,2,false
+BOTTOM,퍼티그,2,false
+BOTTOM,fatigue,2,false
+BOTTOM,카고,1.5,false
+BOTTOM,cargo,1.5,false
+BOTTOM,조거,1.5,false
+BOTTOM,jogger,1.5,false
+BOTTOM,트레이닝,1,false
+BOTTOM,츄리닝,1,false
+BOTTOM,스웨트팬츠,1,false
+BOTTOM,sweatpants,1,false
+BOTTOM,sweat pants,1,false
+BOTTOM,track pants,1,false
+BOTTOM,트랙팬츠,1,false
+BOTTOM,레깅스,1,false
+BOTTOM,leggings,1,false
+BOTTOM,바이커쇼츠,1,false
+BOTTOM,biker shorts,1,false
+BOTTOM,테일러드 쇼츠,2.5,false
+BOTTOM,tailored shorts,2.5,false
+BOTTOM,치노 쇼츠,2,false
+BOTTOM,chino shorts,2,false
+BOTTOM,데님 쇼츠,1.5,false
+BOTTOM,denim shorts,1.5,false
+BOTTOM,청반바지,1.5,false
+BOTTOM,운동 반바지,1,false
+BOTTOM,athletic shorts,1,false
+BOTTOM,running shorts,1,false
+BOTTOM,펜슬,4,false
+BOTTOM,pencil,4,false
+BOTTOM,플리츠 미디,3.5,false
+BOTTOM,pleated midi,3.5,false
+BOTTOM,a라인,3,false
+BOTTOM,a-line,3,false
+BOTTOM,슬립스커트,3,false
+BOTTOM,slip skirt,3,false
+BOTTOM,미니스커트,2.5,false
+BOTTOM,mini skirt,2.5,false
+BOTTOM,데님스커트,2,false
+BOTTOM,denim skirt,2,false
+BOTTOM,청치마,2,false
+BOTTOM,테니스,1.5,false
+BOTTOM,tennis skirt,1.5,false
+DRESS,이브닝드레스,5,true
+DRESS,evening dress,5,true
+DRESS,gown,5,true
+DRESS,칵테일,4.5,false
+DRESS,cocktail,4.5,false
+DRESS,시스,4,false
+DRESS,sheath,4,false
+DRESS,랩원피스,3.5,false
+DRESS,wrap dress,3.5,false
+DRESS,테일러드 점프수트,3.5,false
+DRESS,tailored jumpsuit,3.5,false
+DRESS,셔츠원피스,3,false
+DRESS,shirt dress,3,false
+DRESS,니트원피스,3,false
+DRESS,knit dress,3,false
+DRESS,슬립원피스,3,false
+DRESS,slip dress,3,false
+DRESS,선드레스,2.5,false
+DRESS,sundress,2.5,false
+DRESS,티셔츠원피스,2,false
+DRESS,t-shirt dress,2,false
+DRESS,유틸리티 점프수트,2,false
+DRESS,utility jumpsuit,2,false
+SHOES,페이턴트,5,true
+SHOES,patent,5,true
+SHOES,에나멜,5,true
+SHOES,오페라펌프,5,true
+SHOES,opera pump,5,true
+SHOES,캡토,4.5,false
+SHOES,cap-toe,4.5,false
+SHOES,cap toe,4.5,false
+SHOES,홀커트,5,false
+SHOES,wholecut,5,false
+SHOES,whole-cut,5,false
+SHOES,몽크,4,false
+SHOES,monk,4,false
+SHOES,더비,4,false
+SHOES,derby,4,false
+SHOES,홀스빗,4,false
+SHOES,horsebit,4,false
+SHOES,펌프스,4,false
+SHOES,pump,4,false
+SHOES,힐,4,false
+SHOES,heel,4,false
+SHOES,키튼힐,4,false
+SHOES,kitten heel,4,false
+SHOES,드레스부츠,4,false
+SHOES,dress boot,4,false
+SHOES,brogue oxford,4,false
+SHOES,brogue derby,3.5,false
+SHOES,페니,3.5,false
+SHOES,penny,3.5,false
+SHOES,태슬,3.5,false
+SHOES,tassel,3.5,false
+SHOES,첼시,3.5,false
+SHOES,chelsea,3.5,false
+SHOES,힐 앵클부츠,3.5,false
+SHOES,heeled ankle boot,3.5,false
+SHOES,니하이부츠,3.5,false
+SHOES,knee-high boot,3.5,false
+SHOES,knee high boot,3.5,false
+SHOES,스웨이드로퍼,3,false
+SHOES,suede loafer,3,false
+SHOES,스웨이드 첼시,3,false
+SHOES,suede chelsea,3,false
+SHOES,처카,3,false
+SHOES,chukka,3,false
+SHOES,데저트,3,false
+SHOES,desert boot,3,false
+SHOES,발레플랫,3,false
+SHOES,ballet flat,3,false
+SHOES,메리제인,3,false
+SHOES,mary jane,3,false
+SHOES,뮬,3,false
+SHOES,mule,3,false
+SHOES,레더 스니커즈,2.5,false
+SHOES,leather sneaker,2.5,false
+SHOES,minimal sneaker,2.5,false
+SHOES,보트슈즈,2.5,false
+SHOES,boat shoe,2.5,false
+SHOES,스트랩샌들,2.5,false
+SHOES,strappy sandal,2.5,false
+SHOES,strap sandal,2.5,false
+SHOES,워커,2.5,false
+SHOES,컴뱃,2.5,false
+SHOES,combat,2.5,false
+SHOES,워크부츠,2.5,false
+SHOES,work boot,2.5,false
+SHOES,캔버스 스니커즈,2,false
+SHOES,canvas sneaker,2,false
+SHOES,에스파드리유,2,false
+SHOES,espadrille,2,false
+SHOES,하이킹부츠,1.5,false
+SHOES,hiking boot,1.5,false
+SHOES,어글리,1.5,false
+SHOES,청키 스니커즈,1.5,false
+SHOES,chunky sneaker,1.5,false
+SHOES,dad sneaker,1.5,false
+SHOES,어그,1.5,false
+SHOES,ugg,1.5,false
+SHOES,러닝화,1,false
+SHOES,running,1,false
+SHOES,슬라이드,1,false
+SHOES,slide,1,false
+SHOES,쪼리,1,false
+SHOES,flip-flop,1,false
+BAG,이브닝 클러치,5,false
+BAG,evening clutch,5,false
+BAG,브리프케이스,4.5,false
+BAG,briefcase,4.5,false
+BAG,탑핸들,4,false
+BAG,top-handle,4,false
+BAG,top handle,4,false
+BAG,가죽 토트,4,false
+BAG,leather tote,4,false
+BAG,structured bag,4,false
+BAG,숄더,3,false
+BAG,shoulder bag,3,false
+BAG,가죽 크로스백,3,false
+BAG,leather crossbody,3,false
+BAG,가죽 백팩,2.5,false
+BAG,leather backpack,2.5,false
+BAG,나일론 백팩,1.5,false
+BAG,nylon backpack,1.5,false
+BAG,에코백,1.5,false
+BAG,캔버스토트,1.5,false
+BAG,canvas tote,1.5,false
+BAG,힙색,1.5,false
+BAG,hip bag,1.5,false
+BAG,belt bag,1.5,false
+BAG,짐백,1,false
+BAG,gym bag,1,false
+ACCESSORY,보타이,5,true
+ACCESSORY,bow tie,5,true
+ACCESSORY,bowtie,5,true
+ACCESSORY,넥타이,4.5,false
+ACCESSORY,necktie,4.5,false
+ACCESSORY,포켓스퀘어,4,false
+ACCESSORY,pocket square,4,false
+ACCESSORY,드레스워치,4,false
+ACCESSORY,dress watch,4,false
+ACCESSORY,가죽밴드,4,false
+ACCESSORY,leather-strap watch,4,false
+ACCESSORY,leather strap,4,false
+ACCESSORY,드레스벨트,4,false
+ACCESSORY,dress belt,4,false
+ACCESSORY,페도라,3.5,false
+ACCESSORY,fedora,3.5,false
+ACCESSORY,비니,2,false
+ACCESSORY,beanie,2,false
+ACCESSORY,캔버스벨트,2,false
+ACCESSORY,canvas belt,2,false
+ACCESSORY,웨빙벨트,2,false
+ACCESSORY,webbing belt,2,false
+ACCESSORY,스포츠워치,2,false
+ACCESSORY,스마트워치,2,false
+ACCESSORY,smartwatch,2,false
+ACCESSORY,sport watch,2,false
+ACCESSORY,볼캡,1.5,false
+ACCESSORY,ball cap,1.5,false
+ACCESSORY,baseball cap,1.5,false
+ACCESSORY,버킷햇,1.5,false
+ACCESSORY,bucket hat,1.5,false
+SCARF,실크스카프,3.5,false
+SCARF,silk scarf,3.5,false
+SCARF,캐시미어 머플러,3.5,false
+SCARF,울 머플러,3.5,false
+SCARF,cashmere scarf,3.5,false
+SCARF,wool muffler,3.5,false
+SCARF,wool scarf,3.5,false
+SCARF,청키니트 머플러,2.5,false
+SCARF,chunky knit scarf,2.5,false
+SCARF,반다나,1.5,false
+SCARF,bandana,1.5,false
+EYEWEAR,스포츠 고글,1,false
+EYEWEAR,sports goggles,1,false
+# est
+OUTER,suit,4,false
+OUTER,수트,4,false
+OUTER,chester,4.5,false
+OUTER,체스터,4.5,false
+OUTER,coat,4,false
+OUTER,코트,4,false
+OUTER,jacket,2.5,false
+OUTER,windshell,1.5,false
+OUTER,wind shell,1.5,false
+OUTER,shell jacket,1.5,false
+OUTER,hard-shell,1.5,false
+MID,vest,3,false
+MID,베스트,3,false
+TOP,fine-gauge,3.5,false
+TOP,fine gauge,3.5,false
+TOP,파인게이지,3.5,false
+TOP,fine knit,3.5,false
+TOP,fine-knit,3.5,false
+TOP,turtleneck,3,false
+TOP,터틀넥,3,false
+TOP,roll-neck,3,false
+TOP,rollneck,3,false
+TOP,shirt,3,false
+TOP,셔츠,3,false
+TOP,jumper,3,false
+TOP,crew-neck,2,false
+TOP,crew neck,2,false
+TOP,jersey,2,false
+TOP,bodysuit,2,false
+BOTTOM,tailored trousers,4,false
+BOTTOM,wool trousers,4,false
+BOTTOM,suit trouser,4,false
+BOTTOM,pleated trousers,3.5,false
+BOTTOM,trousers,3.5,false
+BOTTOM,pants,3,false
+BOTTOM,바지,3,false
+BOTTOM,팬츠,3,false
+BOTTOM,jeans,2.5,false
+BOTTOM,청바지,2.5,false
+BOTTOM,denim,2.5,false
+BOTTOM,데님,2.5,false
+BOTTOM,work pants,2,false
+BOTTOM,baker,2,false
+BOTTOM,bermuda,2,false
+BOTTOM,shorts,2,false
+BOTTOM,반바지,2,false
+BOTTOM,플리츠,3.5,false
+BOTTOM,pleated,3.5,false
+BOTTOM,skirt,3,false
+BOTTOM,스커트,3,false
+BOTTOM,치마,3,false
+DRESS,dress,3,false
+DRESS,원피스,3,false
+DRESS,jumpsuit,3,false
+SHOES,oxford,4,false
+SHOES,옥스포드,4,false
+SHOES,brogue,3.5,false
+SHOES,loafer,3.5,false
+SHOES,로퍼,3.5,false
+SHOES,ankle boot,3,false
+SHOES,앵클부츠,3,false
+SHOES,flat,3,false
+SHOES,플랫,3,false
+SHOES,slingback,4,false
+SHOES,슬링백,4,false
+SHOES,boot,2.5,false
+SHOES,부츠,2.5,false
+SHOES,sneaker,2,false
+SHOES,스니커즈,2,false
+SHOES,운동화,1.5,false
+SHOES,trail,1,false
+SHOES,sandal,2,false
+SHOES,샌들,2,false
+BAG,clutch,4.5,false
+BAG,클러치,4.5,false
+BAG,tote,3,false
+BAG,crossbody,3,false
+BAG,크로스백,3,false
+BAG,backpack,1.5,false
+BAG,백팩,1.5,false
+ACCESSORY,leather belt,3.5,false
+ACCESSORY,belt,3,false
+ACCESSORY,벨트,3,false
+ACCESSORY,knit tie,4,false
+ACCESSORY,tie,4.5,false
+ACCESSORY,cap,1.5,false
+ACCESSORY,모자,2,false
+ACCESSORY,watch,3,false
+SCARF,muffler,3.5,false
+SCARF,머플러,3.5,false
+SCARF,scarf,3.5,false
+SCARF,스카프,3.5,false
+SCARF,stole,3.5,false
+# slot fallback (FRM-01, DRESS 3 and BAG / ACCESSORY 2.5 from STYLE-RULES SR-2)
+TOP,*,2,false
+MID,*,2,false
+OUTER,*,2.5,false
+BOTTOM,*,2.5,false
+DRESS,*,3,false
+SHOES,*,2.5,false
+BAG,*,2.5,false
+ACCESSORY,*,2.5,false
+SCARF,*,2.5,false
+EYEWEAR,*,2.5,false

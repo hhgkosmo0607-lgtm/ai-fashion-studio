@@ -1,0 +1,7 @@
+Use your built-in image generation tool in EDIT mode on the attached Image 1 (model-ref.png), using Image 2 (garment-dbcoat.png) as a garment reference. First make sure both images are visible in context (use view_image on each if needed), then edit Image 1. Save the result in the current working directory as t06.png. Do not do anything else.
+
+Image 1 = identity: preserve exactly the man's face, facial features, skin tone, hairstyle, and body proportions.
+Image 2 = garment reference (ignore the person, trousers and bag in Image 2): replace his coat with the coat from Image 2, reproduced exactly — dark brown suede, double-breasted, wide peak lapels, buttoned sleeve strap tabs, long below-knee length, same color and nap texture.
+Under the coat: navy V-neck cardigan over a light blue shirt with a brown patterned tie, grey herringbone wide trousers, dark brown loafers. New location: an arched stone arcade with iron railings, overcast soft light. He walks slowly, hands in coat pockets. Full body, vertical 2:3, centered. Warm muted film grade. No text, logos, or watermark.
+
+When finished, reply with one line: SAVED: <absolute path of t06.png>

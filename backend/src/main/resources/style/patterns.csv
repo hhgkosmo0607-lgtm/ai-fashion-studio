@@ -1,0 +1,118 @@
+# Pattern type, scale, loudness and stripe direction - docs/style-rules/research/formality-texture-pattern.md T4. SR-2.
+# type SOLID TEXTURE_WEAVE STRIPE CHECK DOT FLORAL PAISLEY GEOMETRIC ANIMAL CAMO GRAPHIC NOVELTY TIE_DYE ARGYLE
+#   COLOR_BLOCK; scale MICRO SMALL MEDIUM LARGE; loudness 0-3; direction H (horizontal) or V (vertical), empty = none.
+# An empty pattern text or no match is SOLID. One match per garment, the longest keyword.
+# T4 names a scale only for some patterns and a default for stripe, check, floral (MEDIUM) and graphic (LARGE). Where it
+# names none (texture weaves, dots, paisley …) the scale is est. Loudness follows T4: 0 solid / texture weave,
+# 1 subtle (MICRO, SMALL), 2 standard, 3 loud (large + high contrast, animal, camo, novelty, tie-dye, big graphic).
+keyword,type,scale,loudness,direction
+solid,SOLID,,0,
+plain,SOLID,,0,
+무지,SOLID,,0,
+솔리드,SOLID,,0,
+헤링본,TEXTURE_WEAVE,SMALL,0,
+herringbone,TEXTURE_WEAVE,SMALL,0,
+버즈아이,TEXTURE_WEAVE,MICRO,0,
+birdseye,TEXTURE_WEAVE,MICRO,0,
+bird's eye,TEXTURE_WEAVE,MICRO,0,
+나일헤드,TEXTURE_WEAVE,MICRO,0,
+nailhead,TEXTURE_WEAVE,MICRO,0,
+마이크로 하운드투스,TEXTURE_WEAVE,MICRO,0,
+micro houndstooth,TEXTURE_WEAVE,MICRO,0,
+피케,TEXTURE_WEAVE,MICRO,0,
+pique,TEXTURE_WEAVE,MICRO,0,
+stripe,STRIPE,MEDIUM,2,
+스트라이프,STRIPE,MEDIUM,2,
+줄무늬,STRIPE,MEDIUM,2,
+핀스트라이프,STRIPE,MICRO,1,V
+pinstripe,STRIPE,MICRO,1,V
+pin stripe,STRIPE,MICRO,1,V
+초크,STRIPE,SMALL,1,V
+chalk stripe,STRIPE,SMALL,1,V
+펜슬,STRIPE,SMALL,1,V
+pencil stripe,STRIPE,SMALL,1,V
+뱅커,STRIPE,MEDIUM,2,V
+banker,STRIPE,MEDIUM,2,V
+세로,STRIPE,MEDIUM,2,V
+vertical stripe,STRIPE,MEDIUM,2,V
+브레통,STRIPE,MEDIUM,2,H
+breton,STRIPE,MEDIUM,2,H
+breton stripe,STRIPE,MEDIUM,2,H
+브레통 스트라이프,STRIPE,MEDIUM,2,H
+가로,STRIPE,MEDIUM,2,H
+horizontal stripe,STRIPE,MEDIUM,2,H
+럭비,STRIPE,LARGE,2,H
+rugby stripe,STRIPE,LARGE,2,H
+check,CHECK,MEDIUM,2,
+체크,CHECK,MEDIUM,2,
+plaid,CHECK,MEDIUM,2,
+깅엄,CHECK,SMALL,1,
+gingham,CHECK,SMALL,1,
+글렌,CHECK,MEDIUM,2,
+글렌체크,CHECK,MEDIUM,2,
+글렌 체크,CHECK,MEDIUM,2,
+glen,CHECK,MEDIUM,2,
+윈도우페인,CHECK,LARGE,2,
+windowpane,CHECK,LARGE,2,
+타탄,CHECK,MEDIUM,2,
+tartan,CHECK,MEDIUM,2,
+버팔로,CHECK,LARGE,3,
+buffalo,CHECK,LARGE,3,
+하운드투스,CHECK,MEDIUM,2,
+houndstooth,CHECK,MEDIUM,2,
+마드라스,CHECK,MEDIUM,2,
+madras,CHECK,MEDIUM,2,
+dot,DOT,MEDIUM,2,
+도트,DOT,MEDIUM,2,
+땡땡이,DOT,MEDIUM,2,
+polka,DOT,MEDIUM,2,
+작은 도트,DOT,SMALL,1,
+small dot,DOT,SMALL,1,
+pin dot,DOT,MICRO,1,
+floral,FLORAL,MEDIUM,2,
+플로럴,FLORAL,MEDIUM,2,
+꽃무늬,FLORAL,MEDIUM,2,
+flower,FLORAL,MEDIUM,2,
+paisley,PAISLEY,MEDIUM,2,
+페이즐리,PAISLEY,MEDIUM,2,
+geometric,GEOMETRIC,MEDIUM,2,
+기하학,GEOMETRIC,MEDIUM,2,
+animal,ANIMAL,MEDIUM,3,
+애니멀,ANIMAL,MEDIUM,3,
+leopard,ANIMAL,MEDIUM,3,
+레오파드,ANIMAL,MEDIUM,3,
+호피,ANIMAL,MEDIUM,3,
+zebra,ANIMAL,MEDIUM,3,
+지브라,ANIMAL,MEDIUM,3,
+snake,ANIMAL,MEDIUM,3,
+뱀피,ANIMAL,MEDIUM,3,
+camo,CAMO,LARGE,3,
+카모,CAMO,LARGE,3,
+camouflage,CAMO,LARGE,3,
+graphic,GRAPHIC,LARGE,3,
+그래픽,GRAPHIC,LARGE,3,
+big logo,GRAPHIC,LARGE,3,
+빅로고,GRAPHIC,LARGE,3,
+logo,GRAPHIC,SMALL,1,
+로고,GRAPHIC,SMALL,1,
+lettering,GRAPHIC,MEDIUM,2,
+레터링,GRAPHIC,MEDIUM,2,
+print,GRAPHIC,MEDIUM,2,
+프린트,GRAPHIC,MEDIUM,2,
+big print,GRAPHIC,LARGE,3,
+빅 프린트,GRAPHIC,LARGE,3,
+novelty,NOVELTY,LARGE,3,
+tropical,NOVELTY,LARGE,3,
+트로피컬,NOVELTY,LARGE,3,
+hawaiian,NOVELTY,LARGE,3,
+하와이안,NOVELTY,LARGE,3,
+tie-dye,TIE_DYE,LARGE,3,
+tie dye,TIE_DYE,LARGE,3,
+타이다이,TIE_DYE,LARGE,3,
+argyle,ARGYLE,MEDIUM,2,
+아가일,ARGYLE,MEDIUM,2,
+fair isle,ARGYLE,MEDIUM,2,
+페어아일,ARGYLE,MEDIUM,2,
+color block,COLOR_BLOCK,LARGE,2,
+colour block,COLOR_BLOCK,LARGE,2,
+컬러블록,COLOR_BLOCK,LARGE,2,

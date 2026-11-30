@@ -1,0 +1,8 @@
+Use your built-in image generation tool to create one new image. Save it in the current working directory as {fileName}. Do not do anything else.
+
+A real macro photograph of fabric or leather, laid flat and filling the whole frame. True-to-life textile photography with visible texture and natural light. Vertical 2:3. No text, logo, watermark, people, hands, or faces.
+
+BRIEF:
+{briefEn}
+
+When finished, reply with one line: SAVED: <absolute path of {fileName}>

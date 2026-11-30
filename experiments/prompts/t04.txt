@@ -1,0 +1,6 @@
+Use your built-in image generation tool in EDIT mode on the attached Image 1 (model-ref.png). First make sure Image 1 is visible in context (use view_image on model-ref.png if needed), then edit it. Save the result in the current working directory as t04.png. Do not do anything else.
+
+Edit instructions — preserve exactly: the man's face, facial features, skin tone, hairstyle, and body proportions from Image 1; keep the same long chocolate-brown suede single-breasted coat with point collar.
+Change: replace the burgundy knit with a forest-green cable-knit crew-neck sweater over a white shirt with a brown tie; replace the trousers with cream wide pleated wool trousers; he now holds an olive canvas duffel bag in his right hand; change the pose to walking toward the camera on a cobblestone street beside a weathered limestone building. Keep the overcast soft daylight and warm muted film grade. Full body, vertical 2:3, model centered. No text, logos, or watermark.
+
+When finished, reply with one line: SAVED: <absolute path of t04.png>

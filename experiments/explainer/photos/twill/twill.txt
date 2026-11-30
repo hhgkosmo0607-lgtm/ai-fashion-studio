@@ -1,0 +1,9 @@
+Use your built-in image generation tool to create one new image. Save it in the current working directory as twill.png. Do not do anything else.
+
+A real macro photograph of a woven cotton 2/2 twill fabric, like khaki chino or gabardine cloth, laid flat and filling the whole frame.
+The twill wales (diagonal ribs) must run clearly and evenly from the LOWER LEFT to the UPPER RIGHT across the entire frame, parallel, never changing direction.
+Individual yarns are visible: each diagonal rib is made of warp floats passing over two weft yarns, shifting one yarn per row.
+Warm camel-khaki color, soft raking window light from the left that reveals the rib texture, sharp focus, true-to-life textile photography, slight natural fiber fuzz.
+Vertical 2:3. No text, no logo, no watermark, no hands, no garment edges.
+
+When finished, reply with one line: SAVED: <absolute path of twill.png>

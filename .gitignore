@@ -1,0 +1,40 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# backend
+backend/.gradle/
+backend/build/
+backend/bin/
+
+# web
+web/node_modules/
+# the harness worktrees link these to the main checkout's; a link is a file, so the slash form misses it
+web/node_modules
+mobile/node_modules
+web/dist/
+
+# runtime data (uploads, generated images, renders)
+data/
+
+# experiments: keep scripts and reports, not images or raw logs
+experiments/runs/
+experiments/datasets/**
+!experiments/datasets/README.md
+!experiments/datasets/analysis/labels.csv
+
+# built web app (vite build output)
+backend/src/main/resources/static/
+
+# sample outputs (generated images)
+samples/
+experiments/analysis/runs/
+experiments/prompts/*.png
+
+# secrets
+.env
+experiments/size-chart/runs*/
+experiments/explainer/runs/
+experiments/harness/reports/*.log
+experiments/harness/reports/*.jsonl

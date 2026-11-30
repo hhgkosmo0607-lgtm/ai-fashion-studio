@@ -1,0 +1,9 @@
+You are reviewing this repository's backend (backend/src/main/java) for adherence to its own architecture rules. Do not modify any files. Read docs/ARCHITECTURE.md sections 3.1, 3.1.1, 3.2 and AGENTS.md section 5 first; they are the rules.
+
+Review for:
+1. Clean Architecture layering: domain purity (no framework, no I/O), dependency direction (adapter -> application -> domain), ports owned by application, adapter DTOs not leaking, transaction boundaries in application.
+2. Module boundaries: modules only use other modules' `api` packages; no cycles; jobs imports no feature module.
+3. OOP: rich domain model vs anemic (rules living in services that belong in entities), encapsulation of aggregates (internal entities changed only via roots, collections read-only), SRP (oversized classes doing several user intents), OCP/LSP/ISP/DIP as described in the rules, value objects validated on creation, and over-abstraction (interfaces with one implementation and no real reason).
+4. Anything else a senior reviewer would flag as a design smell in this codebase.
+
+Be concrete: for each finding give severity (high/medium/low), file:line, what rule it breaks, and a short concrete fix. Also list what is done well (briefly). Do not report style nits. Answer in Korean, as Markdown, at most about 60 findings-lines.

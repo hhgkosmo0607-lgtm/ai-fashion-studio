@@ -1,0 +1,48 @@
+.layout { display: grid; gap: var(--space-4); }
+@media (min-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); align-items: start; }
+  .options { position: sticky; top: var(--space-4); }
+}
+
+.drop {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  border: 1.5px dashed var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-ink-muted);
+  overflow: hidden;
+  cursor: pointer;
+}
+.drop:hover { border-color: var(--color-ink-muted); }
+.drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.drop img { max-height: 420px; max-width: 100%; }
+.dropText { display: grid; gap: 6px; text-align: center; font-size: 14px; line-height: 1.5; }
+.dropText strong { font-family: var(--font-display); font-size: 22px; color: var(--color-ink); }
+
+.h2 { margin: 0 0 var(--space-2); font-size: 14px; }
+.options .h2 + * { margin-bottom: var(--space-4); }
+.hint { margin: var(--space-2) 0 0; font-size: 12px; color: var(--color-ink-muted); }
+
+/* one choice out of a few: a joined row of buttons */
+.segment { display: flex; border: 1px solid var(--color-line); border-radius: var(--radius); overflow: hidden; }
+.segment button { flex: 1; min-height: 44px; border: 0; background: var(--color-surface); color: var(--color-ink); font: inherit; cursor: pointer; }
+.segment button + button { border-left: 1px solid var(--color-line); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button { min-height: 40px; padding: 0 14px; border: 1px solid var(--color-line); border-radius: 999px;
+  background: var(--color-surface); color: var(--color-ink); font: inherit; font-size: 14px; cursor: pointer; }
+
+.segment button.on, .chips button.on { background: var(--color-accent); color: var(--color-accent-ink); border-color: var(--color-accent); }
+
+.strip { display: flex; gap: var(--space-2); overflow-x: auto; padding-bottom: var(--space-1); }
+@media (min-width: 900px) { .strip { flex-wrap: wrap; overflow: visible; } }
+.thumb, .thumbOn {
+  flex: 0 0 72px; height: 96px; padding: 0; border: 2px solid transparent; border-radius: 8px;
+  overflow: hidden; background: var(--color-surface); cursor: pointer;
+}
+.thumbOn { border-color: var(--color-accent); }
+.thumb img, .thumbOn img { width: 100%; height: 100%; object-fit: cover; }

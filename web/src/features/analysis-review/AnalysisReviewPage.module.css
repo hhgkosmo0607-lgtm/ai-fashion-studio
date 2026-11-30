@@ -1,0 +1,25 @@
+.photo {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.warn {
+  color: var(--color-danger);
+  font-size: 12px;
+}
+
+.muted {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-size: 12px;
+}
+
+.layout { display: grid; gap: var(--space-4); }
+@media (min-width: 900px) {
+  .layout { grid-template-columns: minmax(280px, 2fr) minmax(0, 3fr); align-items: start; }
+  .photoCol { position: sticky; top: var(--space-4); }
+  .photo { max-height: calc(100dvh - 160px); }
+}

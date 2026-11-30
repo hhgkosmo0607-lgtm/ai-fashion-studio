@@ -1,0 +1,9 @@
+**/node_modules
+**/build
+**/.gradle
+backend/src/main/resources/static
+experiments
+samples
+data
+.git
+.env

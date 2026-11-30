@@ -1,0 +1,28 @@
+Do not read any files or skills and do not run commands. Look at the attached image and analyse the main fashion garment for a styling app.
+- bbox values are fractions of image width/height: [x0, y0, x1, y1], 0..1.
+- Mark the single most prominent garment as is_primary. List every visible human face in faces_detected (empty if none).
+- colors: 1-3 colors of the PRIMARY garment only, hex as #RRGGBB, Korean names natural for fashion (e.g. 초콜릿 브라운).
+- details: concrete construction details a tailor would check (collar type, closure and button count, sleeve type, pockets, seams, cuffs, belt...). Be precise; do not guess details you cannot see.
+- subtype, material.guess, pattern, fit, length, details, season, style_keywords: write in English.
+- visible_text: any brand or text visible, else "".
+- shape: fixed values a style rule engine computes with. Use null for any field you cannot see or are not sure of; never guess. Fields that do not apply to this category: null.
+  - fit (OUTER, TOP, DRESS): SLIM close to the body; REGULAR standard ease; RELAXED loose but true to size; OVERSIZED deliberately cut much bigger.
+  - length_level (OUTER, TOP, BOTTOM, DRESS): where the hem falls on the body, counted from the top: 1 under the chest, 2 waist, 3 above the hip bone, 4 hip, 5 below the hip, 6 mid-thigh, 7 above the knee, 8 knee, 9 below the knee, 10 calf, 11 ankle, 12 floor.
+  - leg_shape (trousers and shorts only): SKINNY tight down to the ankle; SLIM narrow; TAPERED narrowing toward the ankle; STRAIGHT same width from knee down; BOOTCUT slightly wider below the knee; FLARE clearly wider below the knee; WIDE wide from the hip down; BAGGY loose and full all over.
+  - skirt_shape (skirts, and the skirt part of a dress): PENCIL narrow and fitted; STRAIGHT falls straight; A_LINE widens gently from the waist; PLEATED folded pleats; FLARE full, swinging; TIERED stacked layers. Give either leg_shape or skirt_shape, never both.
+  - rise (BOTTOM): LOW below the navel; MID around the navel; HIGH at or above the natural waist.
+  - warmth (OUTER, TOP, BOTTOM, DRESS): THIN summer weight; MEDIUM spring/autumn weight; THICK winter weight (padding, heavy wool, fleece).
+  - neckline (TOP, DRESS): CREW round; V v-neck; SCOOP low round; BOAT wide and shallow; SQUARE square; COLLARED shirt or polo collar; MOCK short stand-up; TURTLE high folded neck; HENLEY round with a short button placket; HOODED has a hood; OFF_SHOULDER shoulders bare; HALTER straps or ties around the neck.
+  - open_front (OUTER, TOP): true if a zip or buttons open the front all the way down, so it comes off easily as a layer.
+  - waterproof (OUTER, SHOES): NONE; WATER_RESISTANT sheds light rain; WATERPROOF sealed against rain.
+  - pattern_scale (all but BAG and SHOES): NONE solid; MICRO reads as solid from a distance; SMALL; MEDIUM; LARGE bold motifs.
+  - shoe_bulk (SHOES): SLEEK slim, low profile; MEDIUM; CHUNKY thick sole and heavy upper.
+  - distressed (OUTER, TOP, BOTTOM, DRESS): true for rips or damage finishing.
+  - big_logo: true if a large logo or graphic is visible from a distance.
+  - metal (BAG, ACCESSORY, SHOES, OUTER): colour of visible hardware (buttons, zips, buckles, chains, frames): NONE no metal visible; SILVER; GOLD; ROSE_GOLD; GUNMETAL dark grey metal; MIXED two or more metal colours. null if you cannot see the hardware clearly.
+  - heel (SHOES): FLAT no heel; LOW heel up to 5 cm; HIGH heel over 5 cm.
+  - shaft (SHOES): how high the shoe or boot reaches: LOW below the ankle bone; ANKLE covers the ankle; MID_CALF mid calf; KNEE just below the knee; OVER_KNEE above the knee.
+  - deep_neck (TOP, DRESS): true for a deep V or deep scoop neckline that shows the chest; false if not.
+  - sheen (all): MATTE no shine; SOFT gentle lustre; HIGH clearly shiny (satin, metallic, patent, glossy nylon).
+  - texture (OUTER, TOP, BOTTOM, DRESS): the surface you see: SMOOTH flat and even; BRUSHED soft raised surface (flannel, fleece, brushed cotton); ROUGH coarse (tweed, linen slub, canvas); NAPPED suede or nubuck nap; RIBBED ribs or corduroy wales; FUZZY long hairy fibres (mohair, angora, shaggy); QUILTED stitched padding; PILE velvet or velour; KNIT visible knit stitches.
+Answer only with the JSON object.

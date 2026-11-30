@@ -1,0 +1,68 @@
+/*
+ * Lookbook pages in the CLOSET ARCHIVE system (docs/CLOSET-ARCHIVE.md, 2026-11-20). The frame, the text block, the
+ * themes and the photo layouts come from explainer.css; this file only adds what a lookbook has of its own: color
+ * dots under a look, credits under a detail crop, the accent swatches, the layering list and the six-look grid.
+ */
+.title-en { margin-top: 10px; font: 400 30px var(--latin); letter-spacing: .06em; color: var(--gold); }
+.lookbook .block .rule { margin: 30px 0 26px; }
+.lookbook.l-split-left .line, .lookbook.l-split-right .line { font-size: 36px; line-height: 1.5; }
+
+/* color dots: the look's palette, as in the reference's formula pages */
+.dots { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 26px 18px; margin-top: auto; margin-bottom: 40px; flex: none; }
+.dots li { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.dot { flex: none; width: 54px; height: 54px; border-radius: 50%; border: 1px solid rgb(0 0 0 / 18%); }
+.dot-name { font: 400 30px/1.25 var(--sans); color: var(--ink); }
+
+/* detail: a close crop on top, the pieces as credits */
+.detail-photo { transform: scale(var(--zoom)); transform-origin: var(--photo-pos); }
+.lookbook.l-top-photo { --top-photo: 620px; }
+.lookbook.l-top-photo h1 { font-size: 76px; }
+.credits { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0 44px; margin-top: 6px; border-top: 1px solid var(--hair); flex: none; }
+.credits li { padding: 18px 0; border-bottom: 1px solid var(--hair); min-width: 0; }
+.credit-slot { font: 500 24px var(--sans); letter-spacing: .2em; color: var(--gold); }
+.credit-name { margin-top: 6px; font: 400 34px/1.35 var(--sans); color: var(--ink); }
+.reason { margin-top: 26px; font-size: 34px; }
+
+/* accents: one swatch per look, then the recipes */
+.lookbook.l-swatches h1 { font-size: 62px; }
+.lookbook.l-swatches .block .rule, .lookbook.l-list .block .rule, .lookbook.l-grid .block .rule { margin: 22px 0 0; }
+.accents { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 26px; margin-top: 30px; margin-bottom: 0; }
+.swatches.accents:has(li) .chip { height: 96px; }
+.accents .sw-name { margin-top: 10px; font-size: 24px; letter-spacing: .1em; white-space: nowrap; overflow: hidden; }
+.accents .sw-note { margin-top: 2px; font-size: 30px; line-height: 1.25; color: var(--ink); }
+.recipes { margin-top: 26px; counter-reset: r; }
+.recipes li { counter-increment: r; padding: 9px 0; grid-template-columns: 70px minmax(0, 1fr); }
+.recipes .no::before { content: counter(r, decimal-leading-zero); }
+.recipes .no { font-size: 28px; }
+.recipes .head-line { font-size: 28px; }
+
+/* layering: a color bar per look, the layers from inside out */
+.layers { margin-top: 26px; }
+.layers li { grid-template-columns: 34px minmax(0, 1fr); align-items: stretch; padding: 18px 0; }
+.bar { width: 12px; border-radius: 6px; }
+.layers .head-line { font-size: 40px; }
+.layers .body-line { margin-top: 4px; font-size: 30px; }
+.layers .body-line span + span::before { content: "  +  "; color: var(--hair); }
+
+/* the edit: all six looks */
+.lookbook.l-grid h1 { font-size: 72px; }
+.looks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 22px; margin-top: 34px; flex: none; }
+.looks figure { min-width: 0; }
+.look-photo { height: 290px; overflow: hidden; border: 1px solid var(--hair); }
+.look-photo .photo { object-position: 50% 20%; }
+.looks figcaption { margin-top: 12px; font: 400 26px/1.3 var(--sans); color: var(--ink); }
+.looks figcaption span { font: 400 28px var(--latin); color: var(--gold); margin-right: 6px; }
+
+/* cover: the lookbook's photo is a person, keep the head */
+.lookbook .cover-frame .photo { object-position: 50% 15%; }
+.lookbook .ai { right: 24px; bottom: 16px; }
+.lookbook.l-cover .ai, .lookbook.l-swatches .ai, .lookbook.l-list .ai, .lookbook.l-grid .ai { display: none; }
+
+/* dense: older lookbooks with long reasons and concepts */
+.lookbook.l-top-photo.dense { --top-photo: 430px; }
+.lookbook.l-top-photo.dense h1 { font-size: 60px; }
+.lookbook.dense .credits li { padding: 12px 0; }
+.lookbook.dense .credit-name { font-size: 28px; }
+.lookbook.dense .reason { margin-top: 18px; font-size: 28px; line-height: 1.45; }
+.lookbook.l-split-left.dense .line, .lookbook.l-split-right.dense .line { font-size: 30px; }
+.lookbook.l-split-left.dense h1, .lookbook.l-split-right.dense h1 { font-size: 64px; }

@@ -1,0 +1,4 @@
+.h2 { margin: 0 0 var(--space-3); font-size: 16px; }
+.video { display: block; width: 100%; max-width: 420px; aspect-ratio: 9 / 16; margin: var(--space-3) auto; border-radius: 8px; background: #000; }
+.link { display: flex; align-items: center; justify-content: center; margin-top: var(--space-2); text-decoration: none; }
+.note { margin: var(--space-2) 0 0; color: var(--color-ink-muted); font-size: 13px; }

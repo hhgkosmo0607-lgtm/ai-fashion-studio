@@ -1,0 +1,204 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "topic",
+    "titleKo",
+    "titleEn",
+    "slides"
+  ],
+  "properties": {
+    "topic": {
+      "type": "string"
+    },
+    "titleKo": {
+      "type": "string"
+    },
+    "titleEn": {
+      "type": "string"
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "position",
+          "type",
+          "title",
+          "sentences",
+          "diagram",
+          "photo"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "position": {
+            "type": "integer"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "COVER",
+              "DEFINITION",
+              "DIAGRAM",
+              "COMPARISON",
+              "PHOTO",
+              "CARE",
+              "STYLING_TIP",
+              "ORIGIN",
+              "MYTH",
+              "CHECKLIST",
+              "GLOSSARY",
+              "SUMMARY"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "sentences": {
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "text",
+                "kind"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "FACT",
+                    "OPINION"
+                  ]
+                }
+              }
+            }
+          },
+          "diagram": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "weavePreset",
+              "columns",
+              "rows",
+              "steps"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "NONE",
+                  "WEAVE",
+                  "COMPARE",
+                  "STEPS"
+                ]
+              },
+              "weavePreset": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "plain-1-1-v1",
+                  "twill-2-2-v1",
+                  "satin-5-v1",
+                  "herringbone-2-2-v1",
+                  null
+                ]
+              },
+              "columns": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "label",
+                    "cells"
+                  ],
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "cells": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "label",
+                    "detail"
+                  ],
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "photo": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "purpose",
+                  "briefEn"
+                ],
+                "properties": {
+                  "purpose": {
+                    "type": "string",
+                    "enum": [
+                      "TEXTURE",
+                      "STYLING"
+                    ]
+                  },
+                  "briefEn": {
+                    "type": "string"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

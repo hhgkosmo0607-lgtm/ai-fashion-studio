@@ -1,0 +1,50 @@
+# Clothing insulation (clo) of single garments, ASHRAE Standard 55 tables, as published in pythermalcomfort
+# (utilities.py clo_individual_garments and clo_typical_ensembles), MIT License, Copyright (c) 2019 Federico Tartarini.
+# https://github.com/CenterForTheBuiltEnvironment/pythermalcomfort - downloaded 2026-11-30. See THIRD-PARTY-NOTICES.md.
+# Furniture, sleepwear, hospital gowns and underwear rows are left out. "coat" here is ASHRAE's word for a suit jacket.
+# kind: GARMENT (add these up) or ENSEMBLE (a whole outfit, for tests)
+kind,name,clo
+GARMENT,"Ankle socks",0.02
+GARMENT,"Shoes or sandals",0.02
+GARMENT,"Panty hose",0.02
+GARMENT,"Calf length socks",0.03
+GARMENT,"Knee socks (thick)",0.06
+GARMENT,"Short shorts",0.06
+GARMENT,"Walking shorts",0.08
+GARMENT,"T-shirt",0.08
+GARMENT,"Boots",0.1
+GARMENT,"Sleeveless scoop-neck blouse",0.12
+GARMENT,"Long underwear bottoms",0.15
+GARMENT,"Short-sleeve knit shirt",0.17
+GARMENT,"Sleeveless vest (thin)",0.1
+GARMENT,"Sleeveless vest (thick)",0.17
+GARMENT,"Short-sleeve dress shirt",0.19
+GARMENT,"Long underwear top",0.2
+GARMENT,"Thick skirt",0.23
+GARMENT,"Long-sleeve dress shirt",0.25
+GARMENT,"Long-sleeve flannel shirt",0.34
+GARMENT,"Long-sleeve sweat shirt",0.34
+GARMENT,"Thin trousers",0.15
+GARMENT,"Thick trousers",0.24
+GARMENT,"Sweatpants",0.28
+GARMENT,"Thin skirt",0.14
+GARMENT,"Long-sleeve shirt dress (thin)",0.33
+GARMENT,"Long-sleeve shirt dress (thick)",0.47
+GARMENT,"Short-sleeve shirt dress",0.29
+GARMENT,"Sleeveless, scoop-neck shirt (thin)",0.23
+GARMENT,"Sleeveless, scoop-neck shirt (thick)",0.27
+GARMENT,"Long sleeve shirt (thin)",0.25
+GARMENT,"Long sleeve shirt (thick)",0.36
+GARMENT,"Single-breasted coat (thin)",0.36
+GARMENT,"Single-breasted coat (thick)",0.44
+GARMENT,"Double-breasted coat (thin)",0.42
+GARMENT,"Double-breasted coat (thick)",0.48
+ENSEMBLE,"Walking shorts, short-sleeve shirt",0.36
+ENSEMBLE,"Typical summer indoor clothing",0.5
+ENSEMBLE,"Knee-length skirt, short-sleeve shirt, sandals, underwear",0.54
+ENSEMBLE,"Trousers, short-sleeve shirt, socks, shoes, underwear",0.57
+ENSEMBLE,"Trousers, long-sleeve shirt",0.61
+ENSEMBLE,"Knee-length skirt, long-sleeve shirt, full slip",0.67
+ENSEMBLE,"Sweat pants, long-sleeve sweatshirt",0.74
+ENSEMBLE,"Jacket, Trousers, long-sleeve shirt",0.96
+ENSEMBLE,"Typical winter indoor clothing",1.0

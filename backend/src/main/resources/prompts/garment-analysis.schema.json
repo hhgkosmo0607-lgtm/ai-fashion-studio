@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["garments_detected", "faces_detected", "attributes", "confidence"],
+  "properties": {
+    "garments_detected": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["label", "bbox", "is_primary"],
+      "properties": {"label": {"type": "string"}, "bbox": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4}, "is_primary": {"type": "boolean"}}}},
+    "faces_detected": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["bbox"],
+      "properties": {"bbox": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4}}}},
+    "attributes": {"type": "object", "additionalProperties": false,
+      "required": ["category", "subtype", "colors", "material", "pattern", "fit", "length", "details", "season", "style_keywords", "visible_text", "shape"],
+      "properties": {
+        "category": {"type": "string", "enum": ["OUTER", "TOP", "BOTTOM", "DRESS", "SHOES", "BAG", "ACCESSORY"]},
+        "subtype": {"type": "string"},
+        "colors": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["name_en", "name_ko", "hex", "role"],
+          "properties": {"name_en": {"type": "string"}, "name_ko": {"type": "string"}, "hex": {"type": "string"}, "role": {"type": "string", "enum": ["PRIMARY", "SECONDARY", "ACCENT"]}}}},
+        "material": {"type": "object", "additionalProperties": false, "required": ["guess", "confidence"], "properties": {"guess": {"type": "string"}, "confidence": {"type": "number"}}},
+        "pattern": {"type": "string"}, "fit": {"type": "string"}, "length": {"type": "string"},
+        "details": {"type": "array", "items": {"type": "string"}},
+        "season": {"type": "array", "items": {"type": "string"}},
+        "style_keywords": {"type": "array", "items": {"type": "string"}},
+        "visible_text": {"type": "string"},
+        "shape": {"type": "object", "additionalProperties": false,
+          "required": ["fit", "length_level", "leg_shape", "skirt_shape", "rise", "warmth", "neckline", "open_front", "waterproof", "pattern_scale", "shoe_bulk", "distressed", "big_logo", "metal", "heel", "shaft", "deep_neck", "sheen", "texture"],
+          "properties": {
+            "fit": {"type": ["string", "null"], "enum": ["SLIM", "REGULAR", "RELAXED", "OVERSIZED", null]},
+            "length_level": {"type": ["integer", "null"]},
+            "leg_shape": {"type": ["string", "null"], "enum": ["SKINNY", "SLIM", "TAPERED", "STRAIGHT", "BOOTCUT", "FLARE", "WIDE", "BAGGY", null]},
+            "skirt_shape": {"type": ["string", "null"], "enum": ["PENCIL", "STRAIGHT", "A_LINE", "PLEATED", "FLARE", "TIERED", null]},
+            "rise": {"type": ["string", "null"], "enum": ["LOW", "MID", "HIGH", null]},
+            "warmth": {"type": ["string", "null"], "enum": ["THIN", "MEDIUM", "THICK", null]},
+            "neckline": {"type": ["string", "null"], "enum": ["CREW", "V", "SCOOP", "BOAT", "SQUARE", "COLLARED", "MOCK", "TURTLE", "HENLEY", "HOODED", "OFF_SHOULDER", "HALTER", null]},
+            "open_front": {"type": ["boolean", "null"]},
+            "waterproof": {"type": ["string", "null"], "enum": ["NONE", "WATER_RESISTANT", "WATERPROOF", null]},
+            "pattern_scale": {"type": ["string", "null"], "enum": ["NONE", "MICRO", "SMALL", "MEDIUM", "LARGE", null]},
+            "shoe_bulk": {"type": ["string", "null"], "enum": ["SLEEK", "MEDIUM", "CHUNKY", null]},
+            "distressed": {"type": ["boolean", "null"]},
+            "big_logo": {"type": ["boolean", "null"]},
+            "metal": {"type": ["string", "null"], "enum": ["NONE", "SILVER", "GOLD", "ROSE_GOLD", "GUNMETAL", "MIXED", null]},
+            "heel": {"type": ["string", "null"], "enum": ["FLAT", "LOW", "HIGH", null]},
+            "shaft": {"type": ["string", "null"], "enum": ["LOW", "ANKLE", "MID_CALF", "KNEE", "OVER_KNEE", null]},
+            "deep_neck": {"type": ["boolean", "null"]},
+            "sheen": {"type": ["string", "null"], "enum": ["MATTE", "SOFT", "HIGH", null]},
+            "texture": {"type": ["string", "null"], "enum": ["SMOOTH", "BRUSHED", "ROUGH", "NAPPED", "RIBBED", "FUZZY", "QUILTED", "PILE", "KNIT", null]}
+          }}
+      }},
+    "confidence": {"type": "number"}
+  }
+}

@@ -1,0 +1,92 @@
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.head > div {
+  flex: 1;
+}
+
+.no {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--color-accent);
+}
+
+.title {
+  margin: 0;
+  font-size: 17px;
+}
+
+.en {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--color-ink-muted);
+}
+
+.ok {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.items {
+  margin: var(--space-3) 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.items li {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.slot {
+  flex: 0 0 56px;
+  color: var(--color-ink-muted);
+  font-size: 12px;
+}
+
+.concept {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-ink-muted);
+}
+
+.layering {
+  margin: var(--space-2) 0;
+  padding: var(--space-2);
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.layering p {
+  margin: var(--space-1) 0 0;
+}
+
+.stale {
+  margin: var(--space-2) 0 0;
+  font-size: 12px;
+  color: var(--color-danger);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.outfits { display: grid; gap: var(--space-4); }
+@media (min-width: 900px) {
+  .outfits { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  /* the next-step buttons stay in reach under a long list */
+  .footer { position: sticky; bottom: var(--space-3); flex-direction: row; padding: var(--space-3); border: 1px solid var(--color-line);
+    border-radius: var(--radius); background: var(--color-surface); box-shadow: 0 4px 14px rgb(0 0 0 / 8%); }
+}

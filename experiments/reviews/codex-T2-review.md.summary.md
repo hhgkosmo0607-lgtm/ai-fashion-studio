@@ -1,0 +1,3 @@
+Completed the T2 review changes in the scoped messenger domain, service, poller, repository, migration, and tests, plus the permitted `WorkArea.save` method. Sessions now retry transient errors, advance past failed incoming updates, require final approval in confirm mode, and resume partially completed delivery.
+
+Manual compilation passed. All 10 messenger unit tests and 4 ArchitectureTests passed. The requested offline Gradle command could not start because the sandbox denied Gradle’s file-lock socket; Docker-backed persistence tests remain unrun.

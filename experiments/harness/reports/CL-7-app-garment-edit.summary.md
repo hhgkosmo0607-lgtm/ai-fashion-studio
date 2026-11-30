@@ -1,0 +1,1 @@
+The typecheck failure comes from a pre-existing CSS import in `mobile/src/constants/theme.ts`. That file and the TypeScript configuration are outside CL-7’s allowed scope, so I stopped without changing them. Lint passed; typecheck remains blocked.

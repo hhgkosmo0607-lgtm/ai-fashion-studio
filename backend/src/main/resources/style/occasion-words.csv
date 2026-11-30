@@ -1,0 +1,29 @@
+# "코디 짜기" (SR-7): the words of a request's notes that name an occasion. Notes holding only these words (and
+# "룩", "코디", "용", "갈 때") go to the rule engine with that occasion; anything else is left to the AI.
+keyword,occasion
+출근,OFFICE_BC
+회사,OFFICE_BC
+오피스,OFFICE_BC
+office,OFFICE_BC
+면접,OFFICE_BUSINESS
+정장,OFFICE_BUSINESS
+미팅,OFFICE_BUSINESS
+interview,OFFICE_BUSINESS
+데이트,DATE
+date,DATE
+하객,WEDDING_GUEST
+결혼식,WEDDING_GUEST
+wedding,WEDDING_GUEST
+장례,FUNERAL
+조문,FUNERAL
+funeral,FUNERAL
+여행,TRAVEL
+travel,TRAVEL
+주말,WEEKEND
+weekend,WEEKEND
+집,LOUNGE
+홈웨어,LOUNGE
+운동,LOUNGE
+파티,FORMAL
+격식,FORMAL
+formal,FORMAL

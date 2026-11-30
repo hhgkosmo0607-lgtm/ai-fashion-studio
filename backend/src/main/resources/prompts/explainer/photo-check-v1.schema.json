@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["images"],
+  "properties": {
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file", "verdict", "reason"],
+        "properties": {
+          "file": { "type": "string" },
+          "verdict": { "type": "string", "enum": ["PASS", "FAIL"] },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  }
+}

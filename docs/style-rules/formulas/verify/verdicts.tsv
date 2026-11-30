@@ -1,0 +1,55 @@
+# Source check of HIGH formulas (2026-11-30). CONFIRMED = 3+ different sites show the combination on one page;
+# WEAK/NOT_FOUND = the collector pieced it together or no source shows it; every id not listed in a checked part is PARTIAL.
+# part	id	verdict	note
+01	F-FRM-01	CONFIRMED
+01	F-FUN-01	CONFIRMED	dark suit, not only black
+01	F-WX-08	NOT_FOUND
+01	F-WX-11	NOT_FOUND	windbreaker pairs with skirts/heels in sources, not cargo
+01	F-WX-31	NOT_FOUND	W Korea advises against sneakers with a short puffer
+01	F-WX-41	NOT_FOUND
+01	F-MC-61	WEAK
+01	F-OFC-11	WEAK
+01	F-OFW-13	WEAK
+01	F-WX-10	WEAK
+01	F-WX-19	WEAK
+01	F-WX-30	WEAK
+01	F-FUN-02	PARTIAL	Gentleman's Gazette advises against loafers at funerals
+01	F-WGW-03	PARTIAL	"no black stockings" not found in any open source
+02	F-WX-57	CONFIRMED	long linen trousers cooler than shorts (Elle)
+02	F-STY-23	CONFIRMED
+02	F-STY-39	CONFIRMED	"lighter on top" is a preference, not a rule
+02	F-COL-02	CONFIRMED
+02	F-COL-05	CONFIRMED
+02	F-COL-06	CONFIRMED
+02	F-COL-09	CONFIRMED	navy + black confirmed (Stitch Fix, SheerLuxe, Vogue KR)
+02	F-COL-13	CONFIRMED
+02	F-COL-23	CONFIRMED
+02	F-COL-25	CONFIRMED
+02	F-WDL-09	CONFIRMED
+02	F-WX-61	NOT_FOUND
+02	F-STY-33	NOT_FOUND
+02	F-WDL-03	NOT_FOUND
+02	F-WDL-45	NOT_FOUND
+02	F-STY-01	WEAK	pieced together from two articles
+02	F-COL-08	WEAK	no source has the white accent
+02	F-STY-19	PARTIAL	Stitch Fix advises against oversized hoodies with joggers
+02	F-WX-46	PARTIAL	Allure: nylon over cotton in rain
+00	F-ITEM-16	CONFIRMED
+00	F-ITEM-47	CONFIRMED
+00	F-CAP-01	CONFIRMED
+00	F-CAP-02	CONFIRMED
+00	F-KW-15	CONFIRMED
+00	F-KW-17	CONFIRMED
+00	F-KW-32	CONFIRMED
+00	F-KW-36	CONFIRMED
+00	F-KW-42	CONFIRMED
+00	F-MC-01	CONFIRMED
+00	F-MC-05	CONFIRMED
+00	F-MC-09	CONFIRMED
+00	F-MC-10	CONFIRMED
+00	F-MC-33	CONFIRMED
+00	F-KW-4	NOT_FOUND
+00	F-KW-37	NOT_FOUND
+00	F-ITEM-01	PARTIAL	cited Vogue page is a white tee, not a shirt
+00	F-KW-17	CONFIRMED	one source pairs short down with a flared skirt (against B5)
+00	F-KW-24	PARTIAL	Vogue advises leather shoes over sneakers with padding

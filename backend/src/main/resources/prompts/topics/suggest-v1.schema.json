@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["topics"],
+  "properties": {
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lane", "topic"],
+        "properties": {
+          "lane": { "type": "string", "enum": ["OUTFIT", "HISTORY", "CURIOSITY"] },
+          "topic": { "type": "string" }
+        }
+      }
+    }
+  }
+}

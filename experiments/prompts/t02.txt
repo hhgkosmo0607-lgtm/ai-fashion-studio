@@ -1,0 +1,7 @@
+Use your built-in image generation tool to create exactly ONE new image (generate, not edit), then save it in the current working directory as t02.png. Do not do anything else.
+
+Input images: Image 1 (attached, model-ref.png) = identity reference only. Keep the same person: same face, hair, and body proportions. Do NOT copy his outfit or background.
+
+Image: Full-body fashion editorial photograph, vertical 2:3. The same man from Image 1 now wears: the same long chocolate-brown suede coat, a forest-green cable-knit sweater over a white shirt with a brown tie, cream wide pleated wool trousers, dark brown leather loafers, holding an olive canvas duffel bag in one hand. He walks toward the camera on a cobblestone street beside a weathered limestone building, overcast soft daylight, warm muted film color grade. Center the model horizontally. Leave clear empty background above his head (top of head at about 10% of image height) and below his feet (feet at about 92%). No text, no letters, no logos, no watermark.
+
+When finished, reply with one line: SAVED: <absolute path of t02.png>

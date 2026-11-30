@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "app",
+      "runtimeExecutable": "./backend/gradlew",
+      "runtimeArgs": [
+        "-p",
+        "backend",
+        "bootRun"
+      ],
+      "port": 8080
+    },
+    {
+      "name": "mobile-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd mobile && exec npx expo start --web --port 8081"
+      ],
+      "port": 8081
+    }
+  ]
+}

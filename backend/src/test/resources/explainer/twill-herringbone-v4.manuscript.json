@@ -1,0 +1,361 @@
+{
+ "topic": "트윌과 헤링본의 차이",
+ "titleKo": "트윌과 헤링본, 사선을 읽는 법",
+ "titleEn": "Twill and Herringbone",
+ "slides": [
+  {
+   "id": "slide-01",
+   "position": 1,
+   "type": "COVER",
+   "title": "사선과 지그재그",
+   "sentences": [],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-02",
+   "position": 2,
+   "type": "DEFINITION",
+   "title": "능직이란",
+   "sentences": [
+    {
+     "id": "s02-1",
+     "text": "실의 교차점이 비스듬히 이어지는 조직",
+     "kind": "FACT"
+    },
+    {
+     "id": "s02-2",
+     "text": "표면에 드러나는 사선 무늬",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-03",
+   "position": 3,
+   "type": "DIAGRAM",
+   "title": "사선이 생기는 원리",
+   "sentences": [
+    {
+     "id": "s03-1",
+     "text": "두 올 위, 두 올 아래의 반복",
+     "kind": "FACT"
+    },
+    {
+     "id": "s03-2",
+     "text": "교차점이 한 칸씩 옆으로 이동",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "WEAVE",
+    "weavePreset": "twill-2-2-v1",
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-04",
+   "position": 4,
+   "type": "DEFINITION",
+   "title": "헤링본이란",
+   "sentences": [
+    {
+     "id": "s04-1",
+     "text": "사선 방향을 일정 간격으로 뒤집은 능직",
+     "kind": "FACT"
+    },
+    {
+     "id": "s04-2",
+     "text": "V자 무늬의 반복",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-05",
+   "position": 5,
+   "type": "DIAGRAM",
+   "title": "되돌아가는 사선",
+   "sentences": [
+    {
+     "id": "s05-1",
+     "text": "오른쪽·왼쪽 사선의 교대 반복",
+     "kind": "FACT"
+    },
+    {
+     "id": "s05-2",
+     "text": "꺾이는 자리마다 V자",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "WEAVE",
+    "weavePreset": "herringbone-2-2-v1",
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-06",
+   "position": 6,
+   "type": "COMPARISON",
+   "title": "한눈에 비교",
+   "sentences": [
+    {
+     "id": "s06-1",
+     "text": "같은 능직, 다른 사선 방향",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "COMPARE",
+    "weavePreset": null,
+    "columns": [
+     "기본 능직",
+     "헤링본"
+    ],
+    "rows": [
+     {
+      "label": "사선",
+      "cells": [
+       "한 방향",
+       "주기적 반전"
+      ]
+     },
+     {
+      "label": "겉모습",
+      "cells": [
+       "평행한 빗금",
+       "V자 지그재그"
+      ]
+     },
+     {
+      "label": "흔한 예",
+      "cells": [
+       "면 치노",
+       "울 코트"
+      ]
+     }
+    ],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-07",
+   "position": 7,
+   "type": "MYTH",
+   "title": "V자면 다 헤링본?",
+   "sentences": [
+    {
+     "id": "s07-1",
+     "text": "V자 무늬는 모두 헤링본",
+     "kind": "FACT"
+    },
+    {
+     "id": "s07-2",
+     "text": "프린트일 수도, 실의 교차로 확인",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-08",
+   "position": 8,
+   "type": "ORIGIN",
+   "title": "이름의 유래",
+   "sentences": [
+    {
+     "id": "s08-1",
+     "text": "청어 뼈를 닮은 V자 배열",
+     "kind": "FACT"
+    },
+    {
+     "id": "s08-2",
+     "text": "소재가 아닌 무늬의 이름",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-09",
+   "position": 9,
+   "type": "STYLING_TIP",
+   "title": "결을 살리는 코디",
+   "sentences": [
+    {
+     "id": "s09-1",
+     "text": "잔잔한 헤링본 코트엔 단색 니트",
+     "kind": "OPINION"
+    },
+    {
+     "id": "s09-2",
+     "text": "면 치노엔 굵은 짜임 상의",
+     "kind": "OPINION"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-10",
+   "position": 10,
+   "type": "CARE",
+   "title": "세탁 전 확인",
+   "sentences": [
+    {
+     "id": "s10-1",
+     "text": "케어 라벨과 혼용률 먼저 확인",
+     "kind": "FACT"
+    },
+    {
+     "id": "s10-2",
+     "text": "물세탁 표시 없는 울은 임의 세탁 금지",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-11",
+   "position": 11,
+   "type": "CHECKLIST",
+   "title": "살 때 확인할 것",
+   "sentences": [
+    {
+     "id": "s11-1",
+     "text": "사선이 한 방향인지",
+     "kind": "FACT"
+    },
+    {
+     "id": "s11-2",
+     "text": "일정 간격으로 꺾이는지",
+     "kind": "FACT"
+    },
+    {
+     "id": "s11-3",
+     "text": "직조인지 프린트인지",
+     "kind": "FACT"
+    },
+    {
+     "id": "s11-4",
+     "text": "혼용률과 세탁 표시",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-12",
+   "position": 12,
+   "type": "GLOSSARY",
+   "title": "알아 둘 용어",
+   "sentences": [
+    {
+     "id": "s12-1",
+     "text": "경사(warp): 세로 방향 실",
+     "kind": "FACT"
+    },
+    {
+     "id": "s12-2",
+     "text": "위사(weft): 가로 방향 실",
+     "kind": "FACT"
+    },
+    {
+     "id": "s12-3",
+     "text": "혼용률: 섬유별 함량 비율",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-13",
+   "position": 13,
+   "type": "SUMMARY",
+   "title": "세 줄 요약",
+   "sentences": [
+    {
+     "id": "s13-1",
+     "text": "능직: 한 방향으로 이어지는 사선",
+     "kind": "FACT"
+    },
+    {
+     "id": "s13-2",
+     "text": "헤링본: 사선이 꺾여 만든 V자",
+     "kind": "FACT"
+    },
+    {
+     "id": "s13-3",
+     "text": "세탁은 조직 이름보다 라벨 기준",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  }
+ ]
+}

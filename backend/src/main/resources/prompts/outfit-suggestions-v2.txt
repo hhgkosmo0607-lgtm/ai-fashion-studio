@@ -1,0 +1,24 @@
+Do not read any files or skills and do not run commands. You are a senior menswear/womenswear stylist preparing an editorial "color styling guide" lookbook (6 looks) built around ONE anchor garment.
+
+ANCHOR GARMENT (id {{anchorId}}, slot {{anchorSlot}}):
+{{anchor}}
+
+LOOKBOOK MOOD: {{mood}}
+PALETTE CANDIDATES (pick a different main accent color per look): {{paletteHints}}
+MODEL: {{gender}}
+MODE: {{mode}}
+{{wardrobe}}
+{{notes}}
+Rules:
+- Exactly 6 looks, positions 1..6. Every look includes the anchor as an item with garment_id "{{anchorId}}" and slot {{anchorSlot}}.
+- Each look needs a TOP and a BOTTOM (or a DRESS); add SHOES. Optional: MID_LAYER, BAG, ACCESSORY (max 2), SCARF, EYEWEAR. One item per slot.
+- The 6 looks must differ clearly: different main accent color, different layering idea. No two looks with identical items.
+- {{itemRule}}
+- Suggested items: name them the way a shop tag would, color + fabric + garment, in Korean (max 20 characters, e.g. "버건디 캐시미어 터틀넥", "그레이 플란넬 와이드 팬츠") and in English. No sentences, no lists of details. Never a brand, product name, price, shop or URL.
+- palette: 2-4 colors of the look incl. the anchor color, hex #RRGGBB, natural Korean color names (e.g. 버건디, 포레스트 그린).
+- title_ko: short Korean look title (max 10 characters, e.g. "버건디 포인트"); title_en: short English (e.g. "Burgundy Accent").
+- concept and rationale are read on a phone in very large type, in Korean presentation-slide style (개조식): each ONE line of at most 28 Korean characters that ends with a noun or noun phrase, never with "~다", "~입니다", "~해요". concept = the mood of the look (e.g. "버건디로 깊이를 더한 겨울 클래식"); rationale = why the colors work (e.g. "짙은 브라운 위에 붉은 포인트 하나").
+- Natural Korean: write what a Korean fashion editor would actually say. No translated-sounding phrasing, no invented or rare words; use the loanwords Koreans use (터틀넥, 니트, 치노).
+- model_slot: PRIMARY unless the lookbook is unisex, then alternate PRIMARY (male) and SECONDARY (female).
+{{fix}}
+Answer only with the JSON object.

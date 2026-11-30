@@ -1,0 +1,139 @@
+.starts {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.start {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-5) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  text-decoration: none;
+}
+
+.start.alt {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--color-line);
+}
+
+.start strong {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.start span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.start em {
+  font-style: normal;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.columns {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 900px) {
+  .starts {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .columns {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+}
+
+.card {
+  padding: var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.card h2 {
+  margin: 0 0 var(--space-3);
+  font-size: 15px;
+}
+
+.muted {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-size: 12px;
+}
+
+.meter {
+  margin-bottom: var(--space-3);
+}
+
+.meterHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: var(--space-1);
+}
+
+.bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-line);
+  overflow: hidden;
+}
+
+.bar div {
+  height: 100%;
+  background: var(--color-accent);
+}
+
+.recent {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recent li {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.recent a {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 48px;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.recent a:hover .title {
+  text-decoration: underline;
+}
+
+.kind {
+  font-size: 11px;
+  color: var(--color-ink-muted);
+}
+
+.title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.status {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--color-bg);
+  color: var(--color-ink-muted);
+}

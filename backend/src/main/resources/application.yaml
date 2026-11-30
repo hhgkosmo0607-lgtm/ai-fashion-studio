@@ -1,0 +1,109 @@
+spring:
+  application:
+    name: ai-fashion-studio
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/aifashion
+    username: aifashion
+    password: aifashion
+  threads:
+    virtual:
+      enabled: true
+  modulith:
+    events:
+      jdbc:
+        schema-initialization:
+          enabled: false
+  mvc:
+    problemdetails:
+      enabled: true
+  servlet:
+    multipart:
+      max-file-size: 30MB
+      max-request-size: 31MB
+
+server:
+  # reachable only from this Mac; phones come in through `tailscale serve`
+  address: 127.0.0.1
+  port: 8080
+  forward-headers-strategy: framework
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,modulith
+
+app:
+  telegram:
+    enabled: ${TELEGRAM_ENABLED:false}
+    token: ${TELEGRAM_BOT_TOKEN:}
+    allowed-chat-ids: ${TELEGRAM_ALLOWED_CHAT_IDS:}
+    base-url: https://api.telegram.org
+  publishing:
+    # posting to Instagram (docs/TRACKS.md §8): off until every value is set in .env
+    r2:
+      account-id: ${R2_ACCOUNT_ID:}
+      bucket: ${R2_BUCKET:}
+      access-key-id: ${R2_ACCESS_KEY_ID:}
+      secret-access-key: ${R2_SECRET_ACCESS_KEY:}
+      public-base-url: ${R2_PUBLIC_BASE_URL:}
+    instagram:
+      base-url: https://graph.instagram.com/v27.0
+      user-id: ${INSTAGRAM_USER_ID:}
+      access-token: ${INSTAGRAM_ACCESS_TOKEN:}
+      poll-interval: 30s
+      poll-limit: 5m
+  security:
+    # set APP_PASSWORD in the environment before opening the app to phones
+    password: ${APP_PASSWORD:}
+    # development only: lets the phone app's browser preview (Expo web, its own port) call this server
+    allowed-origins: ${APP_ALLOWED_ORIGINS:}
+  codex:
+    binary: codex
+    # quality first (docs/phase0/E1-MODEL-PICK.md); one call per garment so the heavy model is affordable
+    analysis-model: gpt-6-astra
+    styling-model: gpt-6-astra
+    judge-model: gpt-6-astra
+    image-model: gpt-6-sol
+    # same accuracy as astra on size charts, ~30% less quota (docs/phase0/E10-SIZE-CHART.md)
+    size-chart-model: gpt-6-sol
+    # E11 explainer trial: separate writer and verifier with search disabled
+    explainer-writer-model: gpt-6-sol
+    explainer-verifier-model: gpt-6-astra
+  closet:
+    # the daily closet sets (docs/PLAN-CLOSET.md §0.1): today's outfit and the day's pick, local time
+    zone: Asia/Seoul
+    today-at: "07:00"
+    pick-at: "12:00"
+    # who makes the morning look: RULES = the style rule engine, no AI call (SR-4; the AI steps in only when the
+    # engine finds nothing), AI = the model as before (kept to compare, SR-5)
+    today-engine: RULES
+    # who picks the midday "살 만한 것": RULES = the garment (wishlist first, else a template) that adds the most good
+    # outfits by the rule engine, no AI call (SR-6; the AI steps in when none adds three), AI = the model as before
+    pick-engine: RULES
+    # who makes "코디 짜기" when its notes are empty or name only an occasion (style/occasion-words.csv): RULES = the
+    # rule engine, no AI call (SR-7; the AI steps in when it finds no owned look, and always for other notes),
+    # AI = the model as before
+    request-engine: RULES
+    # today's temperature and rain for the looks (Open-Meteo: free, no key, non-commercial; the app credits it)
+    weather:
+      enabled: true
+      base-url: https://api.open-meteo.com
+      latitude: 37.566
+      longitude: 126.978
+  storage:
+    root: ${user.home}/ai-fashion-studio-data
+  work-dir: ${user.home}/ai-fashion-studio-data/work
+  jobs:
+    # off in tests, which drive the worker by hand
+    scheduling: ${app.scheduling.enabled:true}
+    # Codex runs one at a time per account anyway; one worker keeps leases honest
+    workers: 1
+    poll-interval: 1s
+    lease: 10m
+    reaper-interval: 30s
+  budget:
+    # USD; image generation on the ChatGPT subscription costs 0 and is limited by quota instead
+    daily-usd: 1.00
+    monthly-usd: 20.00
+    per-lookbook-usd: 1.00

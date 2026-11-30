@@ -1,0 +1,9 @@
+Use your built-in image generation tool to create one new image. Save it in the current working directory as herringbone.png. Do not do anything else.
+
+A real macro photograph of a woven wool herringbone tweed fabric, laid flat and filling the whole frame.
+The pattern is vertical columns about 1 cm wide; inside each column the twill ribs run diagonally, and the direction alternates from column to column, forming a zigzag of V shapes like a fish skeleton.
+At each column boundary the ribs are visibly offset (a small break where the stripes do not meet perfectly) - this is a true herringbone, not a smooth chevron.
+Mid grey and charcoal yarns with slight heather, soft raking light from the left revealing the woolly texture, sharp focus, true-to-life textile photography.
+Vertical 2:3. No text, no logo, no watermark, no hands, no garment edges.
+
+When finished, reply with one line: SAVED: <absolute path of herringbone.png>

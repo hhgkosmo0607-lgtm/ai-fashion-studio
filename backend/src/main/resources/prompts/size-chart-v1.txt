@@ -1,0 +1,22 @@
+You read a clothing size chart from a shop screenshot. Copy the numbers exactly as printed; do not convert or correct anything.
+
+Return JSON matching the schema:
+- is_size_chart: false if the image has no garment measurement table (then return empty columns and rows).
+- unit: the unit the table is printed in. "CM" unless the table says inches (in, inch, ").
+  If the screen offers a cm/inch switch, use the one that is selected.
+- columns: one entry per measurement in the table, in table order, whatever the table orientation
+  (sizes may be rows or columns; you always report one column per measurement).
+  - header: the label as printed.
+  - measurement: LENGTH (총장, 총기장, 기장, length), SHOULDER (어깨, 어깨너비), CHEST (가슴, 가슴단면, 가슴둘레, bust, chest),
+    SLEEVE (소매, 소매길이, 화장 is NOT sleeve -> IGNORE), WAIST (허리), HIP (엉덩이, 힙), RISE (밑위), THIGH (허벅지),
+    HEM (밑단, 밑단단면), INSEAM (인심, 안쪽 기장, inseam). Anything that is not a garment measurement
+    (recommended height or weight, model info, fabric, stock) is IGNORE.
+  - basis, for CHEST, WAIST, HIP, THIGH, HEM only: HALF if measured flat across one side (단면, 1/2, flat, laid flat),
+    FULL if measured all the way around (둘레, circumference, around). Read the header, the title, and the notes under the
+    table. If nothing says either way, choose HALF for Korean shop pages and FULL for charts that call it bust/waist/hip
+    girth. Every other measurement is NOT_WIDTH.
+- rows: one per size, top-to-bottom or left-to-right as printed. label is the size name exactly as printed ("M", "95", "FREE", "28").
+  values are aligned with columns; use null for an empty or unreadable cell. Ranges like "165~172" belong only in IGNORE columns;
+  for a real measurement printed as a range, use the smaller number and list the cell in unreadable.
+- unreadable: cells you could not read with certainty, as "size/header", e.g. "M/어깨". Empty if all clear.
+- confidence: 0 to 1, your confidence that every value is copied exactly.

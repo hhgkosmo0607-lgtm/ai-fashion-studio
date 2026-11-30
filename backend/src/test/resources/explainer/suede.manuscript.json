@@ -1,0 +1,397 @@
+{
+  "topic": "스웨이드 — 가죽의 종류, 누벅과의 차이, 의류 관리",
+  "titleKo": "스웨이드, 결을 읽다",
+  "titleEn": "Understanding Suede",
+  "slides": [
+    {
+      "id": "slide-01",
+      "position": 1,
+      "type": "COVER",
+      "title": "스웨이드, 결을 읽다",
+      "sentences": [
+        {
+          "id": "s01-1",
+          "text": "스웨이드(suede) 재킷을 고르고 입을 때 알아둘 것.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-02",
+      "position": 2,
+      "type": "DEFINITION",
+      "title": "스웨이드는 가죽이다",
+      "sentences": [
+        {
+          "id": "s02-1",
+          "text": "스웨이드는 표면을 가공해 부드러운 잔털을 낸 가죽이다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s02-2",
+          "text": "흔히 원피를 나눈 안쪽 층으로 만들지만, 가공 방식은 제품마다 다르다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-03",
+      "position": 3,
+      "type": "DIAGRAM",
+      "title": "잔털이 생기는 자리",
+      "sentences": [
+        {
+          "id": "s03-1",
+          "text": "가죽을 나누면 겉면이 있는 층과 안쪽 층이 생긴다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s03-2",
+          "text": "스웨이드는 흔히 안쪽 층을 가공해 보송한 표면을 낸다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "STEPS",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": [
+          {
+            "label": "원피",
+            "detail": "겉면과 안쪽 면이 있다"
+          },
+          {
+            "label": "분할",
+            "detail": "두께를 따라 층을 나눈다"
+          },
+          {
+            "label": "표면 가공",
+            "detail": "안쪽 층에 잔털을 낸다"
+          }
+        ]
+      }
+    },
+    {
+      "id": "slide-04",
+      "position": 4,
+      "type": "COMPARISON",
+      "title": "누벅은 어디가 다를까",
+      "sentences": [
+        {
+          "id": "s04-1",
+          "text": "누벅(nubuck)은 가죽의 바깥쪽 표면을 가볍게 갈아 만든다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s04-2",
+          "text": "두 소재 모두 잔털이 있어 겉모습만으로는 구별하기 어렵다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "COMPARE",
+        "weavePreset": null,
+        "columns": ["스웨이드", "누벅"],
+        "rows": [
+          {
+            "label": "주로 쓰는 면",
+            "cells": ["안쪽 면", "바깥 면"]
+          },
+          {
+            "label": "표면",
+            "cells": ["보송한 잔털", "짧고 고운 잔털"]
+          },
+          {
+            "label": "확인할 것",
+            "cells": ["소재 설명", "소재 설명"]
+          }
+        ],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-05",
+      "position": 5,
+      "type": "MYTH",
+      "title": "누벅은 고급 스웨이드?",
+      "sentences": [
+        {
+          "id": "s05-1",
+          "text": "누벅은 스웨이드의 등급이나 하위 종류가 아니다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s05-2",
+          "text": "차이는 주로 잔털을 낸 면에 있다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s05-3",
+          "text": "이름만으로 재킷 전체의 품질을 판단할 수는 없다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-06",
+      "position": 6,
+      "type": "ORIGIN",
+      "title": "이름은 장갑에서 왔다",
+      "sentences": [
+        {
+          "id": "s06-1",
+          "text": "스웨이드라는 말은 프랑스어 ‘gants de Suède’에서 왔다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s06-2",
+          "text": "뜻은 ‘스웨덴의 장갑’이다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-07",
+      "position": 7,
+      "type": "GLOSSARY",
+      "title": "라벨을 읽는 세 단어",
+      "sentences": [
+        {
+          "id": "s07-1",
+          "text": "그레인(grain): 원피의 바깥쪽 표면.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s07-2",
+          "text": "분할가죽(split leather): 원피를 나눠 얻은 안쪽 층.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s07-3",
+          "text": "기모(nap): 표면에 일어난 짧은 섬유.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-08",
+      "position": 8,
+      "type": "COMPARISON",
+      "title": "비슷한 촉감, 다른 소재",
+      "sentences": [
+        {
+          "id": "s08-1",
+          "text": "인조 스웨이드(faux suede)는 스웨이드처럼 보이는 직물일 수 있다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s08-2",
+          "text": "촉감보다 혼용률 라벨의 가죽·섬유 표기를 확인한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "COMPARE",
+        "weavePreset": null,
+        "columns": ["스웨이드", "인조 스웨이드"],
+        "rows": [
+          {
+            "label": "바탕 소재",
+            "cells": ["동물 가죽", "주로 합성섬유"]
+          },
+          {
+            "label": "구별 단서",
+            "cells": ["가죽 표기", "섬유 조성"]
+          }
+        ],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-09",
+      "position": 9,
+      "type": "STYLING_TIP",
+      "title": "옷으로 입을 때",
+      "sentences": [
+        {
+          "id": "s09-1",
+          "text": "스웨이드 재킷은 면 티셔츠와 입으면 표면의 질감이 또렷해 보인다.",
+          "kind": "OPINION"
+        },
+        {
+          "id": "s09-2",
+          "text": "가방 끈이 닿는 어깨는 마찰을 줄이는 편이 좋다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-10",
+      "position": 10,
+      "type": "CARE",
+      "title": "먼지는 마른 상태에서",
+      "sentences": [
+        {
+          "id": "s10-1",
+          "text": "관리 라벨을 먼저 확인한다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s10-2",
+          "text": "라벨이 허용하면 마른 표면을 스웨이드용 솔로 부드럽게 빗는다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s10-3",
+          "text": "솔과 관리제는 눈에 띄지 않는 곳에 먼저 시험한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-11",
+      "position": 11,
+      "type": "CARE",
+      "title": "젖었다면 천천히 말리기",
+      "sentences": [
+        {
+          "id": "s11-1",
+          "text": "라벨을 확인하고, 젖은 곳은 문지르지 말고 마른 천으로 눌러 물기를 뺀다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s11-2",
+          "text": "직접 열을 피하고 통풍되는 곳에서 자연 건조한다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s11-3",
+          "text": "얼룩이 남으면 가죽 의류 전문 세탁점에 맡긴다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-12",
+      "position": 12,
+      "type": "CHECKLIST",
+      "title": "구매 전 네 곳",
+      "sentences": [
+        {
+          "id": "s12-1",
+          "text": "혼용률: 천연가죽인지 합성섬유인지.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-2",
+          "text": "표면: 밝은 곳에서 얼룩과 색 차이를 확인.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-3",
+          "text": "마찰 부위: 소매 끝과 가방 끈이 닿는 어깨.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-4",
+          "text": "관리 라벨: 세탁 방법과 전문 세탁 필요 여부.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-13",
+      "position": 13,
+      "type": "SUMMARY",
+      "title": "세 가지만 기억하기",
+      "sentences": [
+        {
+          "id": "s13-1",
+          "text": "스웨이드는 잔털을 낸 가죽이며, 흔히 안쪽 층으로 만든다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s13-2",
+          "text": "누벅은 바깥쪽 표면을 가공한 가죽이다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s13-3",
+          "text": "구매와 관리의 기준은 소재 표기와 관리 라벨이다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    }
+  ]
+}

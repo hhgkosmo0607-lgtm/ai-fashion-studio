@@ -1,0 +1,146 @@
+.h2 {
+  margin: 0 0 var(--space-3);
+  font-size: 16px;
+}
+
+.muted {
+  margin: 0 0 var(--space-3);
+  color: var(--color-ink-muted);
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+}
+
+.tile,
+.chosen {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.chosen {
+  border-color: var(--color-accent);
+}
+
+.tile img,
+.chosen img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.look {
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.lookHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.lookHead h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.strip {
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;
+}
+
+.strip figure {
+  flex: 0 0 42%;
+}
+
+.strip figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-1) var(--space-1);
+  font-size: 12px;
+}
+
+.strip figcaption button {
+  min-height: 32px;
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background: transparent;
+  font-size: 12px;
+}
+
+.vPASS {
+  color: #2f6b3a;
+  font-weight: 700;
+}
+
+.vWARN {
+  color: #9a6a14;
+  font-weight: 700;
+}
+
+.vFAIL {
+  color: var(--color-danger);
+  font-weight: 700;
+}
+
+.vNONE {
+  color: var(--color-ink-muted);
+}
+
+.next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--space-3);
+  text-decoration: none;
+}
+
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  background: rgb(0 0 0 / 88%);
+  overflow-y: auto;
+}
+
+.viewer img {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.report {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-4);
+  color: #f1ece4;
+  font-size: 13px;
+}
+
+.report ul {
+  padding-left: var(--space-4);
+}
+
+.bad {
+  color: #ff9c8f;
+}
+
+@media (min-width: 900px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 260px)); }
+  .strip figure { flex: 0 0 200px; }
+}

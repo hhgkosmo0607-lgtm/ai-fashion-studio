@@ -1,0 +1,405 @@
+{
+  "topic": "발마칸 코트",
+  "titleKo": "발마칸 코트 읽는 법",
+  "titleEn": "A Guide to the Balmacaan Coat",
+  "slides": [
+    {
+      "id": "slide-01",
+      "position": 1,
+      "type": "COVER",
+      "title": "발마칸 코트 읽는 법",
+      "sentences": [
+        {
+          "id": "s01-1",
+          "text": "발마칸 코트(balmacaan coat)를 알아보는 세 가지 단서.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-02",
+      "position": 2,
+      "type": "DEFINITION",
+      "title": "어떤 코트일까",
+      "sentences": [
+        {
+          "id": "s02-1",
+          "text": "발마칸은 몸통이 넉넉한 싱글브레스트(single-breasted) 오버코트다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s02-2",
+          "text": "래글런 소매(raglan sleeve)와 작은 칼라가 대표적인 형태다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-03",
+      "position": 3,
+      "type": "DIAGRAM",
+      "title": "형태를 읽는 순서",
+      "sentences": [
+        {
+          "id": "s03-1",
+          "text": "한 가지 요소보다 소매, 앞여밈, 칼라를 함께 본다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "STEPS",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": [
+          {
+            "label": "소매",
+            "detail": "봉제선이 목에서 겨드랑이 쪽으로 내려간다"
+          },
+          {
+            "label": "앞여밈",
+            "detail": "단추 한 줄이며, 덮개 아래 숨기기도 한다"
+          },
+          {
+            "label": "칼라",
+            "detail": "대개 작고 단정한 접이식 칼라다"
+          }
+        ]
+      }
+    },
+    {
+      "id": "slide-04",
+      "position": 4,
+      "type": "ORIGIN",
+      "title": "이름의 출처",
+      "sentences": [
+        {
+          "id": "s04-1",
+          "text": "발마칸이라는 이름은 스코틀랜드 인버네스 인근의 지명에서 왔다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s04-2",
+          "text": "전통적으로 걷기 편한 넉넉한 외투를 가리켰다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-05",
+      "position": 5,
+      "type": "COMPARISON",
+      "title": "트렌치와 비교하면",
+      "sentences": [
+        {
+          "id": "s05-1",
+          "text": "트렌치코트(trench coat)는 허리 벨트와 겹여밈이 흔한 구분점이다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "COMPARE",
+        "weavePreset": null,
+        "columns": [
+          "발마칸",
+          "전형적 트렌치"
+        ],
+        "rows": [
+          {
+            "label": "앞여밈",
+            "cells": [
+              "단추 한 줄",
+              "겹여밈"
+            ]
+          },
+          {
+            "label": "허리",
+            "cells": [
+              "대개 벨트 없음",
+              "벨트가 흔함"
+            ]
+          },
+          {
+            "label": "어깨",
+            "cells": [
+              "래글런 소매",
+              "형태가 다양함"
+            ]
+          }
+        ],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-06",
+      "position": 6,
+      "type": "MYTH",
+      "title": "래글런이면 다 발마칸?",
+      "sentences": [
+        {
+          "id": "s06-1",
+          "text": "래글런은 소매를 잇는 방식이며 다른 코트에도 쓰인다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s06-2",
+          "text": "소매선만으로 판단하지 말고 칼라와 앞여밈도 확인한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-07",
+      "position": 7,
+      "type": "GLOSSARY",
+      "title": "함께 알아둘 용어",
+      "sentences": [
+        {
+          "id": "s07-1",
+          "text": "플라이 프런트(fly front): 덮개로 단추를 가린 앞여밈.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s07-2",
+          "text": "트위드(tweed): 발마칸에 흔히 쓰이는 질감 있는 모직물.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s07-3",
+          "text": "뒤트임(vent): 걸을 때 코트 자락이 벌어지는 절개.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-08",
+      "position": 8,
+      "type": "DEFINITION",
+      "title": "길이와 품",
+      "sentences": [
+        {
+          "id": "s08-1",
+          "text": "전통적인 발마칸은 대개 무릎 안팎 길이에 몸통이 여유롭다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s08-2",
+          "text": "제품마다 길이가 달라 이름보다 실제 치수를 확인해야 한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-09",
+      "position": 9,
+      "type": "CHECKLIST",
+      "title": "입어볼 때 확인할 것",
+      "sentences": [
+        {
+          "id": "s09-1",
+          "text": "목에서 내려오는 소매 봉제선을 본다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s09-2",
+          "text": "단추를 잠갔을 때 앞섶이 뜨는지 본다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s09-3",
+          "text": "안에 니트를 입고 팔을 앞으로 뻗어본다.",
+          "kind": "OPINION"
+        },
+        {
+          "id": "s09-4",
+          "text": "주머니와 뒤트임의 봉제 상태를 확인한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-10",
+      "position": 10,
+      "type": "STYLING_TIP",
+      "title": "단정하게 입기",
+      "sentences": [
+        {
+          "id": "s10-1",
+          "text": "셔츠와 곧은 바지 위에 입으면 넉넉한 품이 차분해 보인다.",
+          "kind": "OPINION"
+        },
+        {
+          "id": "s10-2",
+          "text": "코트 자락보다 짧은 재킷을 안에 겹쳐 입어도 좋다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-11",
+      "position": 11,
+      "type": "STYLING_TIP",
+      "title": "가볍게 입기",
+      "sentences": [
+        {
+          "id": "s11-1",
+          "text": "청바지와 얇은 니트에 걸치면 코트의 둥근 어깨선이 드러난다.",
+          "kind": "OPINION"
+        },
+        {
+          "id": "s11-2",
+          "text": "품이 큰 코트라면 바짓단을 간결하게 정리해보자.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-12",
+      "position": 12,
+      "type": "CARE",
+      "title": "소재에 맞춰 관리",
+      "sentences": [
+        {
+          "id": "s12-1",
+          "text": "세탁 전에는 섬유 혼용률과 관리 라벨을 먼저 확인한다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-2",
+          "text": "직조된 울 코트라면 착용 후 부드러운 솔로 표면을 털 수 있다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-3",
+          "text": "젖었다면 열을 피하고 통풍되는 곳에서 말린다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-13",
+      "position": 13,
+      "type": "MYTH",
+      "title": "발마칸은 방수 코트?",
+      "sentences": [
+        {
+          "id": "s13-1",
+          "text": "발마칸은 형태의 이름이며 방수 성능을 뜻하지 않는다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s13-2",
+          "text": "비에 입을 제품이라면 소재와 가공 표시를 따로 확인한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-14",
+      "position": 14,
+      "type": "SUMMARY",
+      "title": "세 가지만 기억하기",
+      "sentences": [
+        {
+          "id": "s14-1",
+          "text": "발마칸의 핵심은 넉넉한 품과 목에서 이어지는 래글런 소매.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s14-2",
+          "text": "작은 칼라와 단추 한 줄의 앞여밈도 함께 본다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s14-3",
+          "text": "착용감과 관리법은 실제 치수와 소재 라벨로 확인한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    }
+  ]
+}

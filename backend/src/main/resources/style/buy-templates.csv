@@ -1,0 +1,42 @@
+# "이걸 사면" 후보 옷 틀 (SR-6). 코디 공식 (docs/style-rules/FORMULAS.md, HIGH·MEDIUM, 반례 제외)에 자주 나온 옷을
+# 총괄이 같은 뜻끼리 묶어 고른 것 (2026-11-30). formulaCount = 공식에 나온 횟수 (묶은 것 합), 동점·순서 참고용.
+# category: wardrobe GarmentCategory, subtype: 분석과 같은 영어 세부 종류, hex: 색 이름의 대표값 (xkcd 표 또는 패션 관용).
+category,subtype,nameKo,colorKo,hex,fit,lengthLevel,legShape,warmth,formulaCount
+TOP,crew-neck tee,흰 크루넥 티셔츠,화이트,#F5F5F2,REGULAR,4,,THIN,29
+TOP,oxford button-down shirt,흰 옥스포드 셔츠,화이트,#F7F7F5,REGULAR,5,,MEDIUM,35
+TOP,oxford button-down shirt,하늘색 옥스포드 셔츠,라이트 블루,#A9C6E8,REGULAR,5,,MEDIUM,3
+TOP,breton striped tee,네이비 줄무늬 티셔츠,네이비,#1F2A44,REGULAR,4,,THIN,3
+TOP,crew-neck sweater,그레이 크루넥 니트,그레이,#8C8C8C,REGULAR,4,,MEDIUM,7
+TOP,crew-neck sweater,크림 니트,크림,#EFE6D2,REGULAR,4,,MEDIUM,4
+TOP,turtleneck sweater,그레이 터틀넥,그레이,#7D7D7D,SLIM,4,,MEDIUM,3
+TOP,sweatshirt,그레이 맨투맨,멜란지 그레이,#9A9A9A,RELAXED,4,,MEDIUM,4
+TOP,hoodie,그레이 후드티,그레이,#8F8F8F,RELAXED,4,,MEDIUM,3
+TOP,cardigan,네이비 가디건,네이비,#22304D,REGULAR,5,,MEDIUM,3
+BOTTOM,straight jeans,중청 일자 청바지,미디엄 워시 데님,#5B7BA6,REGULAR,11,STRAIGHT,MEDIUM,21
+BOTTOM,straight jeans,진청 일자 청바지,다크 인디고,#283A5E,REGULAR,11,STRAIGHT,MEDIUM,9
+BOTTOM,wide jeans,중청 와이드 청바지,미디엄 워시 데님,#6283AD,RELAXED,12,WIDE,MEDIUM,8
+BOTTOM,chinos,베이지 치노,베이지,#C8B38E,REGULAR,11,TAPERED,MEDIUM,9
+BOTTOM,chinos,네이비 치노,네이비,#24304A,REGULAR,11,TAPERED,MEDIUM,8
+BOTTOM,slacks,블랙 슬랙스,블랙,#1C1C1C,REGULAR,11,STRAIGHT,MEDIUM,16
+BOTTOM,wool trousers,그레이 울 트라우저,그레이,#7A7A7A,REGULAR,11,STRAIGHT,MEDIUM,6
+BOTTOM,wide slacks,네이비 와이드 슬랙스,네이비,#232C42,RELAXED,12,WIDE,MEDIUM,6
+BOTTOM,pleated midi skirt,그레이 플리츠 미디 스커트,그레이,#8A8A8A,,10,,MEDIUM,3
+OUTER,trench coat,베이지 트렌치코트,베이지,#C9B48F,REGULAR,8,,MEDIUM,17
+OUTER,blazer,네이비 블레이저,네이비,#1E2A45,REGULAR,5,,MEDIUM,7
+OUTER,blazer,블랙 블레이저,블랙,#1B1B1B,REGULAR,5,,MEDIUM,3
+OUTER,leather jacket,블랙 가죽 재킷,블랙,#151515,REGULAR,4,,MEDIUM,10
+OUTER,wool coat,카멜 울 코트,카멜,#B8885A,REGULAR,9,,THICK,3
+OUTER,wool coat,차콜 울 코트,차콜,#3A3A3C,REGULAR,9,,THICK,3
+OUTER,short puffer jacket,블랙 숏패딩,블랙,#161616,OVERSIZED,4,,THICK,8
+OUTER,long down puffer,블랙 롱패딩,블랙,#141414,OVERSIZED,10,,THICK,4
+OUTER,denim jacket,중청 데님 재킷,미디엄 워시 데님,#5E7FAA,REGULAR,4,,MEDIUM,3
+SHOES,penny loafer,브라운 로퍼,브라운,#5A3A22,,,,,38
+SHOES,penny loafer,블랙 로퍼,블랙,#141414,,,,,26
+SHOES,leather sneaker,흰 가죽 스니커즈,화이트,#F2F2F0,,,,,36
+SHOES,ankle boot,블랙 앵클부츠,블랙,#151515,,,,,14
+SHOES,chelsea boot,블랙 첼시부츠,블랙,#161616,,,,,6
+SHOES,derby,블랙 더비슈즈,블랙,#141414,,,,,5
+SHOES,ballet flats,블랙 발레 플랫,블랙,#171717,,,,,12
+SHOES,pump,블랙 펌프스,블랙,#151515,,,,,5
+SHOES,suede loafer,브라운 스웨이드 로퍼,다크 브라운,#5C4030,,,,,7
+SHOES,shearling boots,체스트넛 무스탕 부츠,체스트넛,#8A5A36,,,,THICK,4

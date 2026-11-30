@@ -1,0 +1,456 @@
+[
+ {
+  "id": "01",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "S",
+    "measurements": {
+     "LENGTH": 68.0,
+     "SHOULDER": 46.0,
+     "CHEST": 52.0,
+     "SLEEVE": 21.0
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "LENGTH": 70.0,
+     "SHOULDER": 48.0,
+     "CHEST": 54.5,
+     "SLEEVE": 22.0
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "LENGTH": 72.0,
+     "SHOULDER": 50.0,
+     "CHEST": 57.0,
+     "SLEEVE": 23.0
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "LENGTH": 74.0,
+     "SHOULDER": 52.0,
+     "CHEST": 59.5,
+     "SLEEVE": 24.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "02",
+  "unit": "CM",
+  "width_basis": "FULL",
+  "rows": [
+   {
+    "label": "XS",
+    "measurements": {
+     "CHEST": 52.0,
+     "LENGTH": 108.0,
+     "SLEEVE": 62.0
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "CHEST": 54.0,
+     "LENGTH": 110.0,
+     "SLEEVE": 63.0
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "CHEST": 56.0,
+     "LENGTH": 112.0,
+     "SLEEVE": 64.0
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "CHEST": 59.0,
+     "LENGTH": 114.0,
+     "SLEEVE": 65.0
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "CHEST": 62.0,
+     "LENGTH": 116.0,
+     "SLEEVE": 66.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "03",
+  "unit": "INCH",
+  "width_basis": "FULL",
+  "rows": [
+   {
+    "label": "S",
+    "measurements": {
+     "WAIST": 36.2,
+     "HIP": 48.3,
+     "RISE": 27.9,
+     "INSEAM": 76.2
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "WAIST": 38.7,
+     "HIP": 50.8,
+     "RISE": 29.2,
+     "INSEAM": 76.2
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "WAIST": 41.3,
+     "HIP": 53.3,
+     "RISE": 30.5,
+     "INSEAM": 76.2
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "WAIST": 44.5,
+     "HIP": 56.5,
+     "RISE": 31.8,
+     "INSEAM": 76.2
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "04",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "90",
+    "measurements": {
+     "LENGTH": 66.0,
+     "SHOULDER": 52.0,
+     "CHEST": 60.0,
+     "SLEEVE": 55.0
+    }
+   },
+   {
+    "label": "95",
+    "measurements": {
+     "LENGTH": 68.0,
+     "SHOULDER": 54.0,
+     "CHEST": 62.5,
+     "SLEEVE": 56.0
+    }
+   },
+   {
+    "label": "100",
+    "measurements": {
+     "LENGTH": 70.0,
+     "SHOULDER": 56.0,
+     "CHEST": 65.0,
+     "SLEEVE": 57.0
+    }
+   },
+   {
+    "label": "105",
+    "measurements": {
+     "LENGTH": 72.0,
+     "SHOULDER": 58.0,
+     "CHEST": 67.5,
+     "SLEEVE": 58.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "05",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "28",
+    "measurements": {
+     "WAIST": 37.0,
+     "THIGH": 31.0,
+     "RISE": 28.0,
+     "HEM": 21.0,
+     "LENGTH": 102.0
+    }
+   },
+   {
+    "label": "29",
+    "measurements": {
+     "WAIST": 38.0,
+     "THIGH": 32.0,
+     "RISE": 28.5,
+     "HEM": 21.5,
+     "LENGTH": 102.0
+    }
+   },
+   {
+    "label": "30",
+    "measurements": {
+     "WAIST": 39.5,
+     "THIGH": 33.0,
+     "RISE": 29.0,
+     "HEM": 22.0,
+     "LENGTH": 103.0
+    }
+   },
+   {
+    "label": "31",
+    "measurements": {
+     "WAIST": 40.5,
+     "THIGH": 34.0,
+     "RISE": 29.5,
+     "HEM": 22.5,
+     "LENGTH": 103.0
+    }
+   },
+   {
+    "label": "32",
+    "measurements": {
+     "WAIST": 42.0,
+     "THIGH": 35.0,
+     "RISE": 30.0,
+     "HEM": 23.0,
+     "LENGTH": 104.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "06",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "FREE",
+    "measurements": {
+     "SHOULDER": 58.0,
+     "CHEST": 64.0,
+     "SLEEVE": 52.0,
+     "LENGTH": 118.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "07",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "S",
+    "measurements": {
+     "LENGTH": 72.5,
+     "SHOULDER": 44.5,
+     "CHEST": 53.5,
+     "SLEEVE": 61.5,
+     "HEM": 52.0
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "LENGTH": 74.5,
+     "SHOULDER": 46.0,
+     "CHEST": 56.0,
+     "SLEEVE": 62.5,
+     "HEM": 54.5
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "LENGTH": 76.5,
+     "SHOULDER": 47.5,
+     "CHEST": 58.5,
+     "SLEEVE": 63.5,
+     "HEM": 57.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "08",
+  "unit": "CM",
+  "width_basis": "FULL",
+  "rows": [
+   {
+    "label": "S",
+    "measurements": {
+     "WAIST": 32.0,
+     "HIP": 46.0,
+     "LENGTH": 78.0
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "WAIST": 34.0,
+     "HIP": 48.0,
+     "LENGTH": 79.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "09",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "1",
+    "measurements": {
+     "LENGTH": 70.0,
+     "SHOULDER": 47.0,
+     "CHEST": 56.0,
+     "SLEEVE": 62.0
+    }
+   },
+   {
+    "label": "2",
+    "measurements": {
+     "LENGTH": 72.0,
+     "SHOULDER": 49.0,
+     "CHEST": 58.5,
+     "SLEEVE": 63.0
+    }
+   },
+   {
+    "label": "3",
+    "measurements": {
+     "LENGTH": 74.0,
+     "SHOULDER": 51.0,
+     "CHEST": 61.0,
+     "SLEEVE": 64.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "10",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "M",
+    "measurements": {
+     "LENGTH": 68.0,
+     "SHOULDER": 50.0,
+     "CHEST": 58.0,
+     "SLEEVE": 60.0
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "LENGTH": 70.0,
+     "SHOULDER": 52.0,
+     "CHEST": 60.5,
+     "SLEEVE": 61.0
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "LENGTH": 72.0,
+     "SHOULDER": 54.0,
+     "CHEST": 63.0,
+     "SLEEVE": 62.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "11",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "S",
+    "measurements": {
+     "LENGTH": 64.0,
+     "SHOULDER": 41.0,
+     "CHEST": 47.0,
+     "SLEEVE": 58.0
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "LENGTH": 66.0,
+     "SHOULDER": 42.5,
+     "CHEST": 49.5,
+     "SLEEVE": 59.0
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "LENGTH": 68.0,
+     "SHOULDER": 44.0,
+     "CHEST": 52.0,
+     "SLEEVE": 60.0
+    }
+   }
+  ],
+  "owned": null
+ },
+ {
+  "id": "12",
+  "unit": "CM",
+  "width_basis": "HALF",
+  "rows": [
+   {
+    "label": "M",
+    "measurements": {
+     "LENGTH": 70.0,
+     "SHOULDER": 49.0,
+     "CHEST": 57.0
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "LENGTH": 72.0,
+     "SHOULDER": 51.0,
+     "CHEST": 59.5
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "LENGTH": 74.0,
+     "SHOULDER": 53.0,
+     "CHEST": 62.0
+    }
+   }
+  ],
+  "owned": null
+ }
+]

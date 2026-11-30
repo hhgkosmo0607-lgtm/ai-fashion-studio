@@ -1,0 +1,3 @@
+M1 메뉴 막대 앱을 지정된 세 파일에 구현했습니다: [AIFashionStudio.swift](/Users/oddnoise/01vscode/ai-fashion-studio-codex/deploy/mac-app/AIFashionStudio.swift), [Info.plist](/Users/oddnoise/01vscode/ai-fashion-studio-codex/deploy/mac-app/Info.plist), [build.sh](/Users/oddnoise/01vscode/ai-fashion-studio-codex/deploy/mac-app/build.sh).
+
+Swift 타입 검사(경고 없음), 앱 번들 빌드, `plutil -lint`를 통과했고, 번들의 프로젝트 경로도 확인했습니다. 기본 컴파일러 캐시가 샌드박스에 막혀 검사는 임시 캐시 경로를 지정해 실행했습니다. 실제 앱 실행과 클릭 동작은 확인하지 못했습니다.

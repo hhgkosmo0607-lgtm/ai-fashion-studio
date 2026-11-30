@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["findings", "diagramFindings"],
+  "properties": {
+    "findings": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "verdict", "reason", "suggestedCorrection"],
+      "properties": {
+        "id": {"type": "string"},
+        "verdict": {"type": "string", "enum": ["OK", "CHECK", "WRONG"]},
+        "reason": {"type": "string"},
+        "suggestedCorrection": {"type": ["string", "null"]}
+      }}},
+    "diagramFindings": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["slideId", "verdict", "reason"],
+      "properties": {
+        "slideId": {"type": "string"},
+        "verdict": {"type": "string", "enum": ["OK", "CHECK", "WRONG"]},
+        "reason": {"type": "string"}
+      }}}
+  }
+}

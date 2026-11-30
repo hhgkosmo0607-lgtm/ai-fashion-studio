@@ -1,0 +1,47 @@
+.h2 {
+  margin: 0 0 var(--space-3);
+  font-size: 16px;
+}
+
+.swipe {
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin: var(--space-3) 0;
+}
+
+.swipe img {
+  flex: 0 0 86%;
+  aspect-ratio: 4 / 5;
+  border-radius: 6px;
+  scroll-snap-align: center;
+  object-fit: cover;
+}
+
+.video {
+  width: 100%;
+  max-width: 420px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 8px;
+  background: #000;
+  margin: var(--space-3) 0;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--space-2);
+  text-decoration: none;
+}
+
+.note {
+  margin: var(--space-2) 0 0;
+  color: var(--color-ink-muted);
+  font-size: 12px;
+  text-align: center;
+}

@@ -1,0 +1,48 @@
+# Colour classes from hex (CIELAB L* C* h, CIE76 hue in degrees) - docs/style-rules/research/color.md P2. SR-2.
+# A bound left empty is open; min <= x < max. Rows of one kind are checked top to bottom, the first that fits wins.
+# kind CLASS: ACHROMATIC when C* < cMax.
+# kind NAME: a colour name (Korean or English, substring) that decides the neutral. ACHROMATIC names (BLACK, WHITE, GREY)
+#   make the colour achromatic whatever its chroma; CAMEL, BEIGE, KHAKI names only split the BEIGE region (no name = BEIGE).
+# kind NEUTRAL: fashion neutrals by L* C* h. DENIM is checked only when the garment is denim (shape-words.csv DENIM);
+#   its hue range is "blue" and is an estimate (est: P2 says only "denim + blue").
+# kind ACHROMATIC: splits achromatic colours without a name. BLACK L* < 30 (COL-09 "dark"), WHITE L* >= 85 (COL-38),
+#   GREY the rest.
+# kind CHROMA: MUTED C* < 30, VIVID C* >= 50 (P2).
+# kind TEMPERATURE: NONE when C* < 5; WARM when the RYB hue (not CIELAB) is in [hMin, hMax); otherwise COOL.
+kind,name,keyword,lMin,lMax,cMin,cMax,hMin,hMax
+CLASS,ACHROMATIC,,,,,10,,
+NAME,BLACK,black,,,,,,
+NAME,BLACK,검정,,,,,,
+NAME,BLACK,블랙,,,,,,
+NAME,WHITE,white,,,,,,
+NAME,WHITE,흰,,,,,,
+NAME,WHITE,화이트,,,,,,
+NAME,WHITE,ivory,,,,,,
+NAME,WHITE,아이보리,,,,,,
+NAME,WHITE,cream,,,,,,
+NAME,WHITE,크림,,,,,,
+NAME,GREY,grey,,,,,,
+NAME,GREY,gray,,,,,,
+NAME,GREY,회색,,,,,,
+NAME,GREY,그레이,,,,,,
+NAME,GREY,charcoal,,,,,,
+NAME,GREY,차콜,,,,,,
+NAME,CAMEL,camel,,,,,,
+NAME,CAMEL,카멜,,,,,,
+NAME,BEIGE,beige,,,,,,
+NAME,BEIGE,베이지,,,,,,
+NAME,BEIGE,taupe,,,,,,
+NAME,BEIGE,stone,,,,,,
+NAME,KHAKI,khaki,,,,,,
+NAME,KHAKI,카키,,,,,,
+NEUTRAL,DENIM,,,,,,200,310
+NEUTRAL,NAVY,,,35,,45,250,300
+NEUTRAL,BEIGE,,40,85,10,40,50,95
+NEUTRAL,BROWN,,,45,,40,30,80
+NEUTRAL,OLIVE,,,55,,35,95,120
+ACHROMATIC,BLACK,,,30,,,,
+ACHROMATIC,WHITE,,85,,,,,
+CHROMA,MUTED,,,,,30,,
+CHROMA,VIVID,,,,50,,,
+TEMPERATURE,NONE,,,,,5,,
+TEMPERATURE,WARM,,,,,,0,150

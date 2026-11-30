@@ -1,0 +1,389 @@
+{
+  "topic": "트윌과 헤링본의 차이",
+  "titleKo": "트윌과 헤링본, 사선의 차이",
+  "titleEn": "Twill and Herringbone",
+  "slides": [
+    {
+      "id": "slide-01",
+      "position": 1,
+      "type": "COVER",
+      "title": "두 사선의 차이",
+      "sentences": [
+        {
+          "id": "s01-1",
+          "text": "헤링본(herringbone)은 능직(트윌, twill)의 한 변형이다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-02",
+      "position": 2,
+      "type": "DEFINITION",
+      "title": "같은 계열, 다른 선",
+      "sentences": [
+        {
+          "id": "s02-1",
+          "text": "능직은 실의 교차점을 어긋나게 배치해 사선을 만든다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s02-2",
+          "text": "헤링본 능직은 그 사선의 방향을 일정 간격으로 바꾼다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-03",
+      "position": 3,
+      "type": "DIAGRAM",
+      "title": "기본 능직의 사선",
+      "sentences": [
+        {
+          "id": "s03-1",
+          "text": "이 2/2 능직에서는 사선이 한 방향으로 이어진다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s03-2",
+          "text": "2/2는 실이 두 올 위, 두 올 아래로 지나는 반복을 뜻한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "WEAVE",
+        "weavePreset": "twill-2-2-v1",
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-04",
+      "position": 4,
+      "type": "DIAGRAM",
+      "title": "헤링본의 꺾임",
+      "sentences": [
+        {
+          "id": "s04-1",
+          "text": "2/2 능직의 진행 방향을 뒤집으면 사선이 마주친다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s04-2",
+          "text": "방향이 바뀌는 자리마다 V자 흐름이 반복된다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "WEAVE",
+        "weavePreset": "herringbone-2-2-v1",
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-05",
+      "position": 5,
+      "type": "COMPARISON",
+      "title": "기본형과 변형",
+      "sentences": [
+        {
+          "id": "s05-1",
+          "text": "헤링본은 별개의 기본 조직이 아니라 능직의 변형이다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "COMPARE",
+        "weavePreset": null,
+        "columns": ["기본 능직", "헤링본 능직"],
+        "rows": [
+          {
+            "label": "사선",
+            "cells": ["한 방향으로 진행", "주기적으로 반전"]
+          },
+          {
+            "label": "표면",
+            "cells": ["평행한 사선", "반복되는 V자"]
+          },
+          {
+            "label": "옷의 예",
+            "cells": ["청바지·치노", "코트·재킷"]
+          }
+        ],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-06",
+      "position": 6,
+      "type": "ORIGIN",
+      "title": "이름에 담긴 모양",
+      "sentences": [
+        {
+          "id": "s06-1",
+          "text": "헤링본이라는 이름은 청어의 뼈를 닮은 무늬에서 왔다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s06-2",
+          "text": "가운데에서 양쪽 사선이 갈라지는 모습을 떠올리면 쉽다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-07",
+      "position": 7,
+      "type": "MYTH",
+      "title": "헤링본은 울일까",
+      "sentences": [
+        {
+          "id": "s07-1",
+          "text": "헤링본은 섬유 이름이 아니라 이 글에서 다루는 직조 무늬다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s07-2",
+          "text": "울 코트뿐 아니라 면 직물에도 쓰일 수 있다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-08",
+      "position": 8,
+      "type": "COMPARISON",
+      "title": "인쇄 무늬와 구별하기",
+      "sentences": [
+        {
+          "id": "s08-1",
+          "text": "지그재그가 보인다고 모두 헤링본 직물은 아니다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "COMPARE",
+        "weavePreset": null,
+        "columns": ["직조 헤링본", "인쇄 지그재그"],
+        "rows": [
+          {
+            "label": "가까이 보면",
+            "cells": ["실의 교차가 반전", "표면에 무늬 인쇄"]
+          },
+          {
+            "label": "확인할 곳",
+            "cells": ["사선의 꺾임", "실과 무늬의 관계"]
+          }
+        ],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-09",
+      "position": 9,
+      "type": "CHECKLIST",
+      "title": "매장에서 보는 네 곳",
+      "sentences": [
+        {
+          "id": "s09-1",
+          "text": "사선이 한쪽으로만 가는지, 반복해 꺾이는지 본다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s09-2",
+          "text": "가까이서 무늬가 실의 교차로 만들어졌는지 본다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s09-3",
+          "text": "혼용률 라벨에서 섬유 구성을 확인한다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s09-4",
+          "text": "옷을 걸어 두고 무늬의 크기와 이어짐을 확인한다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-10",
+      "position": 10,
+      "type": "STYLING_TIP",
+      "title": "무늬의 크기로 입기",
+      "sentences": [
+        {
+          "id": "s10-1",
+          "text": "잔잔한 헤링본 재킷에는 단색 셔츠를 맞춰 보자.",
+          "kind": "OPINION"
+        },
+        {
+          "id": "s10-2",
+          "text": "큰 V자 무늬의 코트는 다른 무늬를 줄이면 차분하다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-11",
+      "position": 11,
+      "type": "CARE",
+      "title": "세탁은 섬유를 먼저",
+      "sentences": [
+        {
+          "id": "s11-1",
+          "text": "세탁 전에는 조직 이름보다 제품의 관리 라벨을 먼저 확인한다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s11-2",
+          "text": "같은 헤링본이라도 섬유와 안감에 따라 관리법이 다르다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s11-3",
+          "text": "라벨이 물세탁을 허용할 때만 그 지시에 따라 세탁한다.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-12",
+      "position": 12,
+      "type": "GLOSSARY",
+      "title": "함께 읽는 직물 용어",
+      "sentences": [
+        {
+          "id": "s12-1",
+          "text": "데님(denim): 청바지에 흔히 쓰이는 능직 직물.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-2",
+          "text": "평직(plain weave): 실이 한 올씩 번갈아 교차하는 조직.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s12-3",
+          "text": "혼용률: 옷에 쓰인 섬유의 종류와 비율.",
+          "kind": "FACT"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-13",
+      "position": 13,
+      "type": "STYLING_TIP",
+      "title": "옷장에서 적용하기",
+      "sentences": [
+        {
+          "id": "s13-1",
+          "text": "사선이 고른 능직 바지는 무늬 있는 상의와 입어 보자.",
+          "kind": "OPINION"
+        },
+        {
+          "id": "s13-2",
+          "text": "헤링본 코트의 V자가 선명하다면 단색 바지가 잘 어울린다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    },
+    {
+      "id": "slide-14",
+      "position": 14,
+      "type": "SUMMARY",
+      "title": "세 가지만 기억하기",
+      "sentences": [
+        {
+          "id": "s14-1",
+          "text": "기본 능직의 사선은 한 방향으로 이어진다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s14-2",
+          "text": "헤링본 능직은 사선이 반전되며 V자를 만든다.",
+          "kind": "FACT"
+        },
+        {
+          "id": "s14-3",
+          "text": "구매할 때는 짜임을 가까이 보고 혼용률을 확인한다.",
+          "kind": "OPINION"
+        }
+      ],
+      "diagram": {
+        "kind": "NONE",
+        "weavePreset": null,
+        "columns": [],
+        "rows": [],
+        "steps": []
+      }
+    }
+  ]
+}

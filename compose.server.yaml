@@ -1,0 +1,39 @@
+# Home server: Postgres + the app. Usage in docs/SERVER-SETUP.md.
+#   docker compose -f compose.server.yaml up -d --build
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: aifashion
+      POSTGRES_USER: aifashion
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-aifashion}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aifashion"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/aifashion
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:-aifashion}
+    ports:
+      # reachable from the home network (phones and laptops on the same Wi-Fi); the app password guards it
+      - "8080:8080"
+    volumes:
+      - appdata:/data
+      # Codex keeps its ChatGPT login and session logs here (login once: see SERVER-SETUP.md)
+      - codexhome:/home/app/.codex
+
+volumes:
+  pgdata:
+  appdata:
+  codexhome:

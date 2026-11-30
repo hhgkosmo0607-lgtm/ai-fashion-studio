@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{htmlLang}}"><head><meta charset="utf-8">
+<link rel="stylesheet" href="{{base}}fonts/fonts.css">{{#zh}}<link rel="stylesheet" href="{{base}}fonts/fonts-zh.css">{{/zh}}<link rel="stylesheet" href="{{base}}explainer.css">
+<style>:root { --photo-pos: {{content.photoPos}}; }</style>
+</head><body class="{{formatClass}} layer-{{layer}}"><main class="slide{{#zh}} lang-zh{{/zh}} theme-{{content.theme}} l-{{content.layout}} tone-{{content.tone}} {{content.density}}">
+{{#layoutCover}}
+<section class="cover box">
+  <p class="logo t">CLOSET<br>ARCHIVE</p><span class="rule"></span>
+  {{#content.photoId}}<div class="cover-frame"><img class="photo" src="assets/{{content.photoId}}.png" alt=""></div>{{/content.photoId}}
+  <h1 class="cover-title t">{{content.title}}</h1>
+  <p class="cover-en t">{{content.titleEn}}</p>
+</section>
+{{#content.photoId}}<p class="ai t">{{aiLabel}}</p>{{/content.photoId}}
+{{/layoutCover}}
+{{#layoutClosing}}<section class="closing box"><p class="logo t">CLOSET<br>ARCHIVE</p><span class="rule"></span></section>{{/layoutClosing}}
+{{#framed}}
+{{#content.photoId}}<div class="pane"><img class="photo" src="assets/{{content.photoId}}.png" alt=""></div><p class="ai t">{{aiLabel}}</p>{{/content.photoId}}
+<header class="head"><p class="t">CLOSET ARCHIVE{{#zh}}<span class="brand-zh"> · 衣橱存档</span>{{/zh}}</p><p class="t">N° {{content.num}}</p></header>
+<section class="body box">
+  <div class="block box">
+    <span class="tick"></span>
+    <p class="label t">{{content.labelEn}}</p>
+    <h1 class="t">{{content.title}}</h1>
+    <span class="rule"></span>
+    {{#content.lines}}<p class="line t">{{.}}</p>{{/content.lines}}
+    {{#content.aside}}<p class="aside t">{{.}}</p>{{/content.aside}}
+  </div>
+  {{#layoutFigure}}<figure class="figure box"><div class="diagram box">{{{diagramMarkup}}}</div>{{#weaveLegend}}<figcaption class="t">{{weaveLegendText}}</figcaption>{{/weaveLegend}}</figure>{{/layoutFigure}}
+  {{#layoutTimeline}}<ol class="timeline box">{{#content.points}}<li><span class="dot"></span><p class="year t">{{year}}</p><p class="point t">{{detail}}</p></li>{{/content.points}}</ol>{{/layoutTimeline}}
+  {{#layoutSwatches}}<ul class="swatches box">{{#content.swatches}}<li><span class="chip" style="background:{{hex}}"></span><p class="sw-name t">{{name}}</p><p class="sw-note t">{{note}}</p><p class="sw-hex t">{{hex}}</p></li>{{/content.swatches}}</ul>{{/layoutSwatches}}
+  {{#layoutTable}}<div class="table box">{{{diagramMarkup}}}</div>{{/layoutTable}}
+  {{#layoutList}}<ol class="items box">{{#content.items}}<li class="{{tag}}"><span class="no t">{{no}}</span><div><p class="head-line t">{{head}}</p>{{#body}}<p class="body-line t">{{body}}</p>{{/body}}</div></li>{{/content.items}}</ol>{{/layoutList}}
+</section>
+<footer class="foot"><p class="t">{{content.labelEn}}</p><p class="t">{{content.num}} / {{content.total}}</p></footer>
+{{/framed}}
+</main></body></html>

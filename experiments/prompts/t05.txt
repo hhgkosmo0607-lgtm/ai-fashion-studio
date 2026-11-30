@@ -1,0 +1,6 @@
+Use your built-in image generation tool in EDIT mode on the attached Image 1 (model-ref.png). First make sure Image 1 is visible in context (use view_image on model-ref.png if needed), then edit it. Save the result in the current working directory as t05.png. Do not do anything else.
+
+Preserve exactly: the man's face, facial features, skin tone, hairstyle, and body proportions; the long chocolate-brown suede single-breasted coat with point collar.
+Change substantially: the location is now the interior of an old wood-paneled library with tall bookshelves and warm lamp light mixed with soft window daylight; he stands in front of the bookshelves with arms crossed loosely, body turned three-quarters, looking off to the side. Under the coat: a cream turtleneck cable sweater and dark olive wide wool trousers, brown loafers. Do NOT keep the original stone column or street. Full body, vertical 2:3, model centered with space above head and below feet. Warm muted film grade. No text, logos, or watermark.
+
+When finished, reply with one line: SAVED: <absolute path of t05.png>

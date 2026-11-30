@@ -1,0 +1,450 @@
+{
+ "topic": "항공점퍼",
+ "titleKo": "항공점퍼의 비밀",
+ "titleEn": "Flight Jacket",
+ "genre": "MILITARY",
+ "slides": [
+  {
+   "id": "slide-01",
+   "position": 1,
+   "type": "COVER",
+   "title": "항공점퍼의 비밀",
+   "labelEn": "",
+   "sentences": [],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "MODEL",
+    "briefEn": "Full-length photo of a Korean man wearing a sage green nylon flight jacket with ribbed knit collar, cuffs and hem, a zip utility pocket on the left sleeve and a bright orange lining, black straight trousers and white sneakers, warm off-white studio wall, soft window light."
+   }
+  },
+  {
+   "id": "slide-02",
+   "position": 2,
+   "type": "DEFINITION",
+   "title": "왜 안감은 주황색일까",
+   "labelEn": "LINING · RESCUE ORANGE",
+   "sentences": [
+    {
+     "id": "s02-1",
+     "text": "뒤집어 입으면 눈에 띄는 색",
+     "kind": "FACT"
+    },
+    {
+     "id": "s02-2",
+     "text": "조난 시 구조 신호 역할",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "MODEL",
+    "briefEn": "Full-length photo of a Korean woman wearing the same flight jacket reversed, orange side out, black trousers, plain grey studio wall."
+   }
+  },
+  {
+   "id": "slide-03",
+   "position": 3,
+   "type": "DIAGRAM",
+   "title": "가죽에서 나일론으로",
+   "labelEn": "HISTORY · JET AGE",
+   "sentences": [
+    {
+     "id": "s03-1",
+     "text": "좁아진 조종석, 얇아진 재킷",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "TIMELINE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": [
+     {
+      "label": "1940s",
+      "detail": "가죽과 모피 칼라"
+     },
+     {
+      "label": "1950s",
+      "detail": "나일론 겉감"
+     },
+     {
+      "label": "1960s",
+      "detail": "주황 안감"
+     },
+     {
+      "label": "1970s",
+      "detail": "거리의 옷"
+     }
+    ]
+   },
+   "photo": null
+  },
+  {
+   "id": "slide-04",
+   "position": 4,
+   "type": "PHOTO",
+   "title": "겉은 나일론",
+   "labelEn": "MATERIAL",
+   "sentences": [
+    {
+     "id": "s04-1",
+     "text": "바람과 물에 강한 새틴 조직",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "TEXTURE",
+    "briefEn": "Macro of sage green nylon flight satin, soft folds, a stitched seam, soft daylight."
+   }
+  },
+  {
+   "id": "slide-05",
+   "position": 5,
+   "type": "ORIGIN",
+   "title": "주황은 구조 신호",
+   "labelEn": "LINING · SIGNAL",
+   "sentences": [
+    {
+     "id": "s05-1",
+     "text": "하늘에서 가장 먼저 보이는 색",
+     "kind": "FACT"
+    },
+    {
+     "id": "s05-2",
+     "text": "뒤집어 입는 양면 구조",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "FLAT",
+    "briefEn": "The flight jacket folded on pale stone, front open to show the orange lining, seen from above."
+   }
+  },
+  {
+   "id": "slide-06",
+   "position": 6,
+   "type": "CHECKLIST",
+   "title": "군용 디테일 네 가지",
+   "labelEn": "DETAIL",
+   "sentences": [
+    {
+     "id": "s06-1",
+     "text": "주황 안감",
+     "kind": "FACT"
+    },
+    {
+     "id": "s06-2",
+     "text": "왼팔의 지퍼 포켓",
+     "kind": "FACT"
+    },
+    {
+     "id": "s06-3",
+     "text": "목·손목·허리의 리브 니트",
+     "kind": "FACT"
+    },
+    {
+     "id": "s06-4",
+     "text": "앞여밈 안쪽 덧단",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "DETAIL",
+    "briefEn": "Close crop of the ribbed knit cuff and orange lining edge of the sage green flight jacket."
+   }
+  },
+  {
+   "id": "slide-07",
+   "position": 7,
+   "type": "PHOTO",
+   "title": "왼팔의 작은 주머니",
+   "labelEn": "DETAIL · LEFT SLEEVE",
+   "sentences": [
+    {
+     "id": "s07-1",
+     "text": "펜과 작은 소지품을 넣던 자리",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "DETAIL",
+    "briefEn": "Close crop of the left sleeve utility pocket with a metal zip and pen slots, sage green nylon."
+   }
+  },
+  {
+   "id": "slide-08",
+   "position": 8,
+   "type": "STYLING_TIP",
+   "title": "걸리지 않는 니트 마감",
+   "labelEn": "DETAIL · RIB KNIT",
+   "sentences": [
+    {
+     "id": "s08-1",
+     "text": "목·손목·허리를 조이는 리브 니트",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "STYLING",
+    "briefEn": "The flight jacket on a wooden hanger against a plaster wall, collar and shoulder in frame."
+   }
+  },
+  {
+   "id": "slide-09",
+   "position": 9,
+   "type": "DIAGRAM",
+   "title": "색은 세이지 그린",
+   "labelEn": "COLOR",
+   "sentences": [
+    {
+     "id": "s09-1",
+     "text": "군용의 기본은 초록 계열",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "SWATCH",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [
+     {
+      "label": "SAGE GREEN",
+      "cells": [
+       "#6C7A5B",
+       "겉감 기본색"
+      ]
+     },
+     {
+      "label": "RESCUE ORANGE",
+      "cells": [
+       "#E0661F",
+       "안감"
+      ]
+     },
+     {
+      "label": "BLACK",
+      "cells": [
+       "#1C1C1C",
+       "민간판 인기색"
+      ]
+     }
+    ],
+    "steps": []
+   },
+   "photo": null
+  },
+  {
+   "id": "slide-10",
+   "position": 10,
+   "type": "COMPARISON",
+   "title": "군용과 민간판",
+   "labelEn": "COMPARE",
+   "sentences": [
+    {
+     "id": "s10-1",
+     "text": "같은 형태, 다른 쓰임",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "COMPARE",
+    "weavePreset": null,
+    "columns": [
+     "군용",
+     "민간판"
+    ],
+    "rows": [
+     {
+      "label": "색",
+      "cells": [
+       "세이지 그린",
+       "다양한 색"
+      ]
+     },
+     {
+      "label": "안감",
+      "cells": [
+       "주황",
+       "선택 사항"
+      ]
+     },
+     {
+      "label": "핏",
+      "cells": [
+       "넉넉한 품",
+       "슬림도 있음"
+      ]
+     }
+    ],
+    "steps": []
+   },
+   "photo": null
+  },
+  {
+   "id": "slide-11",
+   "position": 11,
+   "type": "PHOTO",
+   "title": "밀리터리에서 스트릿까지",
+   "labelEn": "STREET",
+   "sentences": [
+    {
+     "id": "s11-1",
+     "text": "오늘은 일상의 겉옷",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "STREET",
+    "briefEn": "A Korean man and woman walking on a quiet autumn street, he in the sage green flight jacket, she in a black one."
+   }
+  },
+  {
+   "id": "slide-12",
+   "position": 12,
+   "type": "STYLING_TIP",
+   "title": "부드러운 대비",
+   "labelEn": "STYLE · 01",
+   "sentences": [
+    {
+     "id": "s12-1",
+     "text": "세이지 그린에 아이보리 팬츠",
+     "kind": "OPINION"
+    },
+    {
+     "id": "s12-2",
+     "text": "짧은 기장엔 넓은 하의",
+     "kind": "OPINION"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "MODEL",
+    "briefEn": "Full-length photo of a Korean woman in the sage green flight jacket, ivory wide trousers, brown loafers, sunlit plaster wall."
+   }
+  },
+  {
+   "id": "slide-13",
+   "position": 13,
+   "type": "CARE",
+   "title": "세탁 전 확인",
+   "labelEn": "CARE",
+   "sentences": [
+    {
+     "id": "s13-1",
+     "text": "케어 라벨 먼저 확인",
+     "kind": "FACT"
+    },
+    {
+     "id": "s13-2",
+     "text": "건조는 라벨 지시대로",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": null
+  },
+  {
+   "id": "slide-14",
+   "position": 14,
+   "type": "SUMMARY",
+   "title": "세 줄 요약",
+   "labelEn": "SUMMARY",
+   "sentences": [
+    {
+     "id": "s14-1",
+     "text": "나일론 겉감, 주황 안감",
+     "kind": "FACT"
+    },
+    {
+     "id": "s14-2",
+     "text": "니트로 마감한 목·손목·허리",
+     "kind": "FACT"
+    },
+    {
+     "id": "s14-3",
+     "text": "군복에서 일상복으로",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   },
+   "photo": {
+    "purpose": "FLAT",
+    "briefEn": "The sage green flight jacket folded on linen, seen from above."
+   }
+  }
+ ],
+ "caption": "안감이 주황색인 이유\n가죽에서 나일론으로, 항공점퍼의 변화\n소매 포켓과 리브 니트까지 디테일 정리\n저장해 두고 꺼내 보기\n\n#항공점퍼 #MA1 #밀리터리룩 #플라이트재킷 #봄버재킷 #아메카지 #남자코디 #패션상식"
+}

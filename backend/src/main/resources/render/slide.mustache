@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="{{base}}fonts/fonts.css">
+<link rel="stylesheet" href="{{base}}explainer.css">
+<link rel="stylesheet" href="{{base}}slide.css">
+<style>:root { --photo-pos: {{cropX}}% {{cropY}}%; }</style>
+</head>
+<body class="{{formatClass}} layer-{{layer}}">
+<main class="slide lookbook theme-{{theme}} l-{{layout}} tone-{{tone}} {{density}}">
+{{#isCover}}
+  <section class="cover box">
+    <p class="logo t">CLOSET<br>ARCHIVE</p><span class="rule"></span>
+    <div class="cover-frame"><img class="photo" src="{{photoUrl}}" alt=""></div>
+    <h1 class="cover-title t">{{content.titleKo}}</h1>
+    <p class="cover-en t">{{content.titleEn}} · {{content.kicker}}</p>
+  </section>
+{{/isCover}}
+{{^isCover}}
+  {{#isOutfit}}<div class="pane"><img class="photo" src="{{photoUrl}}" alt=""></div>{{/isOutfit}}
+  {{#isOutfitDetail}}<div class="pane"><img class="photo detail-photo" src="{{photoUrl}}" alt="" style="--zoom:{{zoom}}"></div>{{/isOutfitDetail}}
+  <header class="head"><p class="t">CLOSET ARCHIVE</p><p class="t">N° {{page}}</p></header>
+  <section class="body box">
+    <div class="block box">
+      <span class="tick"></span>
+      <p class="label t">{{label}}</p>
+{{#isOutfit}}
+      <h1 class="t">{{content.titleKo}}</h1>
+      <p class="title-en t">{{content.titleEn}}</p>
+      <span class="rule"></span>
+      <p class="line t">{{content.concept}}</p>
+{{/isOutfit}}
+{{#isOutfitDetail}}
+      <h1 class="t">{{content.titleKo}}</h1>
+      <span class="rule"></span>
+{{/isOutfitDetail}}
+{{#isColorGuide}}
+      <h1 class="t">{{content.heading}}</h1>
+      <span class="rule"></span>
+{{/isColorGuide}}
+{{#isLayering}}
+      <h1 class="t">{{content.heading}}</h1>
+      <span class="rule"></span>
+{{/isLayering}}
+{{#isClosing}}
+      <h1 class="t">{{content.headingKo}}</h1>
+      <span class="rule"></span>
+{{/isClosing}}
+    </div>
+{{#isOutfit}}
+    <ul class="dots box">{{#content.colors}}<li><span class="dot" style="background:{{hex}}"></span><span class="dot-name t">{{nameKo}}</span></li>{{/content.colors}}</ul>
+{{/isOutfit}}
+{{#isOutfitDetail}}
+    <ul class="credits box">{{#content.items}}<li><p class="credit-slot t">{{slotKo}}</p><p class="credit-name t">{{name}}</p></li>{{/content.items}}</ul>
+    {{#content.rationale}}<p class="aside reason t">{{content.rationale}}</p>{{/content.rationale}}
+{{/isOutfitDetail}}
+{{#isColorGuide}}
+    <ul class="swatches accents box">{{#content.colors}}<li><span class="chip" style="background:{{hex}}"></span><p class="sw-name t">{{nameEn}}</p><p class="sw-note t">{{nameKo}}</p></li>{{/content.colors}}</ul>
+    <ol class="items recipes box">{{#content.recipes}}<li><span class="no t"></span><div><p class="head-line t">{{.}}</p></div></li>{{/content.recipes}}</ol>
+{{/isColorGuide}}
+{{#isLayering}}
+    <ol class="items layers box">{{#content.rows}}<li><span class="bar" style="background:{{hex}}"></span><div><p class="head-line t">{{title}}</p><p class="body-line t">{{#layers}}<span>{{.}}</span>{{/layers}}</p></div></li>{{/content.rows}}</ol>
+{{/isLayering}}
+{{#isClosing}}
+    <div class="looks box">{{#closingLooks}}<figure><div class="look-photo"><img class="photo" src="{{photoUrl}}" alt=""></div><figcaption class="t"><span>{{number}}</span> {{titleKo}}</figcaption></figure>{{/closingLooks}}</div>
+{{/isClosing}}
+  </section>
+  <footer class="foot"><p class="t">{{content.series}} · {{label}}</p><p class="t">{{page}} / {{total}}</p></footer>
+{{/isCover}}
+{{#content.aiDisclosure}}<p class="ai t">AI 생성 이미지</p>{{/content.aiDisclosure}}
+</main>
+</body>
+</html>

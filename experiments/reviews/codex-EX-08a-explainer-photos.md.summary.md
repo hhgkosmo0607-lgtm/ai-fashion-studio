@@ -1,0 +1,3 @@
+Implemented EX-08a in the scoped files: the editorial image generation API and adapter, explainer image state and persistence, job handling, review endpoints, migration, prompt, and tests.
+
+`git diff --check` passed, and `ExplainerImage` compiled with Java 25. The required offline Gradle test command could not start: Gradle’s file-lock service hit the sandbox’s socket restriction, including with `--no-daemon`. The reviewer still needs to run the tests, including the Docker-backed integration test.

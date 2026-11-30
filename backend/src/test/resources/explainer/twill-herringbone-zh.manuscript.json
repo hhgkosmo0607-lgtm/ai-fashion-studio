@@ -1,0 +1,362 @@
+{
+ "topic": "트윌과 헤링본의 차이",
+ "titleKo": "斜纹与人字纹，读懂斜线",
+ "titleEn": "Twill and Herringbone",
+ "slides": [
+  {
+   "id": "slide-01",
+   "position": 1,
+   "type": "COVER",
+   "title": "斜纹与人字纹",
+   "sentences": [],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-02",
+   "position": 2,
+   "type": "DEFINITION",
+   "title": "什么是斜纹",
+   "sentences": [
+    {
+     "id": "s02-1",
+     "text": "经纬交点斜向排列的组织",
+     "kind": "FACT"
+    },
+    {
+     "id": "s02-2",
+     "text": "布面可见的斜向纹路",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-03",
+   "position": 3,
+   "type": "DIAGRAM",
+   "title": "斜线从哪里来",
+   "sentences": [
+    {
+     "id": "s03-1",
+     "text": "两上两下的重复",
+     "kind": "FACT"
+    },
+    {
+     "id": "s03-2",
+     "text": "交点每次横移一格",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "WEAVE",
+    "weavePreset": "twill-2-2-v1",
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-04",
+   "position": 4,
+   "type": "DEFINITION",
+   "title": "什么是人字纹",
+   "sentences": [
+    {
+     "id": "s04-1",
+     "text": "每隔一段就反向的斜纹",
+     "kind": "FACT"
+    },
+    {
+     "id": "s04-2",
+     "text": "反复出现的V形纹",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-05",
+   "position": 5,
+   "type": "DIAGRAM",
+   "title": "折返的斜线",
+   "sentences": [
+    {
+     "id": "s05-1",
+     "text": "左右斜线交替重复",
+     "kind": "FACT"
+    },
+    {
+     "id": "s05-2",
+     "text": "每个转折处都是V形",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "WEAVE",
+    "weavePreset": "herringbone-2-2-v1",
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-06",
+   "position": 6,
+   "type": "COMPARISON",
+   "title": "一眼对比",
+   "sentences": [
+    {
+     "id": "s06-1",
+     "text": "同属斜纹，方向不同",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "COMPARE",
+    "weavePreset": null,
+    "columns": [
+     "基础斜纹",
+     "人字纹"
+    ],
+    "rows": [
+     {
+      "label": "斜线",
+      "cells": [
+       "同一方向",
+       "周期反向"
+      ]
+     },
+     {
+      "label": "外观",
+      "cells": [
+       "平行斜线",
+       "V形锯齿"
+      ]
+     },
+     {
+      "label": "常见",
+      "cells": [
+       "棉质卡其",
+       "羊毛大衣"
+      ]
+     }
+    ],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-07",
+   "position": 7,
+   "type": "MYTH",
+   "title": "V形都是人字纹?",
+   "sentences": [
+    {
+     "id": "s07-1",
+     "text": "V形花纹都是人字纹",
+     "kind": "FACT"
+    },
+    {
+     "id": "s07-2",
+     "text": "也可能是印花，先看纱线交织",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-08",
+   "position": 8,
+   "type": "ORIGIN",
+   "title": "名字的由来",
+   "sentences": [
+    {
+     "id": "s08-1",
+     "text": "像鲱鱼骨的V形排列",
+     "kind": "FACT"
+    },
+    {
+     "id": "s08-2",
+     "text": "是花纹名，不是面料名",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-09",
+   "position": 9,
+   "type": "STYLING_TIP",
+   "title": "突出纹理的搭配",
+   "sentences": [
+    {
+     "id": "s09-1",
+     "text": "细人字纹大衣配纯色针织",
+     "kind": "OPINION"
+    },
+    {
+     "id": "s09-2",
+     "text": "棉质卡其裤配粗纹上衣",
+     "kind": "OPINION"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-10",
+   "position": 10,
+   "type": "CARE",
+   "title": "洗涤前确认",
+   "sentences": [
+    {
+     "id": "s10-1",
+     "text": "先看洗标和成分",
+     "kind": "FACT"
+    },
+    {
+     "id": "s10-2",
+     "text": "没有水洗标识的羊毛不要自行水洗",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-11",
+   "position": 11,
+   "type": "CHECKLIST",
+   "title": "购买时看什么",
+   "sentences": [
+    {
+     "id": "s11-1",
+     "text": "斜线是否同一方向",
+     "kind": "FACT"
+    },
+    {
+     "id": "s11-2",
+     "text": "是否按固定间隔转折",
+     "kind": "FACT"
+    },
+    {
+     "id": "s11-3",
+     "text": "是织纹还是印花",
+     "kind": "FACT"
+    },
+    {
+     "id": "s11-4",
+     "text": "成分和洗涤标识",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-12",
+   "position": 12,
+   "type": "GLOSSARY",
+   "title": "要知道的词",
+   "sentences": [
+    {
+     "id": "s12-1",
+     "text": "经纱(warp): 纵向的纱",
+     "kind": "FACT"
+    },
+    {
+     "id": "s12-2",
+     "text": "纬纱(weft): 横向的纱",
+     "kind": "FACT"
+    },
+    {
+     "id": "s12-3",
+     "text": "成分比例: 各纤维含量",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  },
+  {
+   "id": "slide-13",
+   "position": 13,
+   "type": "SUMMARY",
+   "title": "三句话总结",
+   "sentences": [
+    {
+     "id": "s13-1",
+     "text": "斜纹: 朝一个方向延伸的斜线",
+     "kind": "FACT"
+    },
+    {
+     "id": "s13-2",
+     "text": "人字纹: 斜线折返形成的V形",
+     "kind": "FACT"
+    },
+    {
+     "id": "s13-3",
+     "text": "洗涤以洗标为准",
+     "kind": "FACT"
+    }
+   ],
+   "diagram": {
+    "kind": "NONE",
+    "weavePreset": null,
+    "columns": [],
+    "rows": [],
+    "steps": []
+   }
+  }
+ ],
+ "caption": "斜纹和人字纹的区别\n看懂面料上的斜线\n收藏起来慢慢看\n\n#面料知识 #斜纹 #人字纹 #穿搭 #男生穿搭 #大衣 #卡其裤 #穿搭干货"
+}

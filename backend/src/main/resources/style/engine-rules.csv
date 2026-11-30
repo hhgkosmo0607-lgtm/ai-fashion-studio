@@ -1,0 +1,132 @@
+# Style engine rules - docs/STYLE-RULES.md §3 (C S F T W P) and docs/style-rules/FORMULAS.md §4 (N). SR-3.
+# points: the start value of the rule within its dimension (cap 20); P3-P5 are added to S itself (0-1).
+# A rule with a scaled amount (F2 per 0.5 step, F4 per miss, W2 per 0.15 clo, W5 half at 30-59%) holds its unit here.
+# W5 amounts are weather.md WX-18..22 (STYLE-RULES W5 gives none). Bans (H) have no points: their limits are in
+# engine-weights.csv. noteKo is the line shown to the user as the reason ("톤온톤 · 위아래 명도 차").
+ruleId,dimension,points,noteKo
+C1.3,COLOR,-3,색이 세 계열
+C1.4,COLOR,-10,색이 네 계열
+C1.5,COLOR,-20,색이 다섯 계열 이상
+C2,COLOR,6,톤온톤
+C3.near,COLOR,5,비슷한 색끼리
+C3.far,COLOR,2,가까운 색끼리
+C4,COLOR,4,톤인톤
+C5.high,COLOR,4,위아래 명도 차
+C5.mid,COLOR,2,위아래 명도 차
+C5.low,COLOR,-4,위아래 명도가 비슷한 다른 색
+C6,COLOR,-5,비슷한데 다른 색
+C7,COLOR,-6,진한 색끼리 부딪힘
+C8,COLOR,-6,진한 보색
+C9.low,COLOR,-6,진한 색을 받칠 무채색이 부족
+C9.high,COLOR,2,무채색이 진한 색을 받침
+C10.flat,COLOR,-4,같은 소재·명도의 원톤
+C10.vary,COLOR,2,원톤에 소재 변화
+C11,COLOR,3,떨어진 두 곳에 같은 색
+C12.echo,COLOR,2,무늬 색을 무지 옷이 받음
+C12.clash,COLOR,-6,무늬끼리 겹치는 색이 없음
+N1,COLOR,3,강조는 하나
+N6,COLOR,3,차가운 중립색 + 따뜻한 중립색
+N7,COLOR,3,바탕색에 작은 포인트
+N8.match,COLOR,2,신발 색을 겉옷·하의에 맞춤
+N8.dark,COLOR,1,하의보다 어두운 신발
+S1,SILHOUETTE,8,위아래 볼륨 대비
+S2.ok,SILHOUETTE,3.5,위아래 오버핏 밸런스
+S2.bad,SILHOUETTE,-7,위아래 다 오버핏
+S3.good,SILHOUETTE,6,와이드 하의에 짧은 상의
+S3.bad,SILHOUETTE,-6,와이드 하의에 긴 오버 상의
+S4.good,SILHOUETTE,8,3분할 비율
+S4.tuck,SILHOUETTE,8,상의 앞만 넣어 3분할
+S4.bad,SILHOUETTE,-4,위아래가 반반
+S5,SILHOUETTE,6,짧은 상의 + 긴 하의
+S6,SILHOUETTE,-6,안옷이 겉옷 아래로 나옴
+S7,SILHOUETTE,-4,두꺼운 옷 위에 얇은 옷
+S8.good,SILHOUETTE,5,바지 폭과 신발이 맞음
+S8.bad,SILHOUETTE,-2.5,스키니에 청키한 신발
+S9.good,SILHOUETTE,5,크롭 상의 + 하이라이즈
+S9.bad,SILHOUETTE,-5,크롭 상의 + 로우라이즈
+S10.good,SILHOUETTE,6,치마와 코트 기장이 맞음
+S10.bad,SILHOUETTE,-6,코트가 치마 끝 바로 위에서 끝남
+S11.good,SILHOUETTE,3,스타일에 맞는 실루엣
+S11.bad,SILHOUETTE,-6,실루엣이 흐릿함
+N4,SILHOUETTE,4,겉옷 기장과 바지 폭이 반대
+N5,SILHOUETTE,-3,두꺼운 겉옷 안에 두꺼운 옷
+N10,SILHOUETTE,2,니트 아래 셔츠가 살짝 보임
+F1.1_5,FORMALITY,0,격식이 조금 어긋남
+F1.2,FORMALITY,-4,격식이 어긋남
+F1.2_5,FORMALITY,-8,격식이 크게 어긋남
+F1.highlow,FORMALITY,2,하이로우
+F2,FORMALITY,-8,오늘 상황과 격식이 다름
+F3.1,FORMALITY,-6,재킷과 바지 격식 차이
+F3.2,FORMALITY,-15,재킷과 바지 격식 차이가 큼
+F4,FORMALITY,-4,후드 위 재킷이 어색함
+F5,FORMALITY,-8,스타일이 섞임
+N2,FORMALITY,2,부드러운 옷 + 거친 옷
+T1,TEXTILE,-10,여름 소재와 겨울 소재
+T1.blend,TEXTILE,-4,여름 혼방과 겨울 소재
+T2,TEXTILE,-8,옷 무게 차이가 큼
+T3,TEXTILE,3,질감 대비
+T3.tone,TEXTILE,5,원톤에 질감 대비
+T3.flat,TEXTILE,-3,질감이 한 가지뿐인 단색
+T4,TEXTILE,-4,무늬가 셋
+T5.same,TEXTILE,-12,같은 무늬 같은 크기
+T5.near,TEXTILE,-3,같은 무늬 비슷한 크기
+T5.far,TEXTILE,2,같은 무늬 다른 크기
+T6,TEXTILE,-12,소란한 무늬가 둘
+T7.near,TEXTILE,-8,청청 워시가 한 단계 차이
+T7.light,TEXTILE,2,밝은 청 위 + 진한 청 아래
+T8,TEXTILE,-6,광택 소재가 둘
+W2,WEATHER,-3,오늘 기온과 두께가 맞지 않음
+W3,WEATHER,-2,쌀쌀한 날 가벼운 겉옷이 없음
+W4.swing,WEATHER,1,벗을 수 있는 겹
+W4.layers,WEATHER,1,얇게 여러 겹
+W5.suede,WEATHER,-2,비 올 수 있는 날 스웨이드
+W5.canvas,WEATHER,-2,비 오는 날 캔버스 신발
+W5.light,WEATHER,-1,비 오는 날 밝은 천 신발
+W5.long,WEATHER,-1.5,비 오는 날 끌리는 기장
+W5.crop,WEATHER,0.5,비 오는 날 짧은 기장
+W5.fabric,WEATHER,-1,비 오는 날 시폰·실크·린넨
+W5.shell,WEATHER,1.5,비 오는 날 방수 겉옷
+W6,WEATHER,1,추운 날 목도리
+N9,WEATHER,2,비 오는 날 부츠와 기장
+N11.denim,WEATHER,-1,폭염에 데님
+N11.loose,WEATHER,1,폭염에 여유 있는 핏
+# B: rules from the bad-outfit cases, K: from the Korean winter formulas (STYLE-RULES §3 B, K). SR-3b.
+# B9 has no points of its own: it widens F1. H13-H15 are bans.
+B1,COLOR,-3,진한 비슷한 색이 번져 보임
+B2,SILHOUETTE,-6,상의가 반바지를 덮음
+B3,TEXTILE,-6,큰 무늬끼리 부딪힘
+B4,COLOR,-6,큰 로고가 여럿
+B5,SILHOUETTE,-4,짧은 볼륨 겉옷에 풍성한 치마
+B6,WEATHER,-3,쌀쌀한 날 트인 신발
+B7,FORMALITY,-8,반팔 셔츠에 넥타이
+B8.flare,SILHOUETTE,-3,플레어 바지에 청키한 신발
+B8.suit,SILHOUETTE,-2.5,정장 바지에 청키한 신발
+B10,FORMALITY,-10,격식 있는 자리에 큰 로고
+K3.warm,WEATHER,1,한파에 비니·장갑·목도리
+K3.grip,WEATHER,1,한파에 미끄럼 방지 부츠
+# L: rules that need the SR-9 attributes and belts and socks (STYLE-RULES §3 B, §4; SR-10). L1 LTH-01, L2 LTH-04,
+# L3 F-BAD-43..45, L4 SIL-33 and F-BAD-49/50, L5 SIL-34 and winter principle 7, L6 F-BAD-48, L9 F-BAD-54.
+# L7 (sheen) is T8 and L8 (knit texture) is T3 and C10: no points of their own.
+L1.formal,FORMALITY,-10,벨트와 구두 가죽색이 다름
+L1.blackBrown,FORMALITY,-12,검정과 갈색 가죽이 섞임
+L1.casual,FORMALITY,-3,벨트와 신발 가죽색이 다름
+L2.two,COLOR,-5,금속 장식 색이 둘
+L2.three,COLOR,-8,금속 장식 색이 셋
+L2.casual,COLOR,-3,금속 장식 색이 셋 이상
+L3.sandal,FORMALITY,-6,샌들에 양말
+L3.athletic,FORMALITY,-8,구두·정장 바지에 흰 운동 양말
+L3.ankle,FORMALITY,-3,어두운 앵클부츠 위 흰 양말
+L4.floor,SILHOUETTE,-4,바닥 기장 바지에 굽 없는 신발
+L4.flare,SILHOUETTE,-4,플레어 바지에 굽 없는 신발
+L5.gap,SILHOUETTE,-2,치마와 부츠 사이 맨다리가 김
+L5.cover,SILHOUETTE,1,넓은 바지가 부츠를 덮음
+L5.tuck,SILHOUETTE,1,슬림 바지를 롱부츠에 넣음
+L5.sliver,SILHOUETTE,-2,바지 끝이 부츠 목 바로 위에서 끊김
+L6,FORMALITY,-3,재킷 속 깊은 넥
+L9,COLOR,-4,눈에 띄는 액세서리가 많음
+P3.recent,PREFERENCE,-0.5,최근에 입은 옷
+P3.decay,PREFERENCE,-0.15,최근에 입은 옷
+P4,PREFERENCE,0.10,오래 안 입은 옷
+P4.less,PREFERENCE,0.05,덜 입은 옷
+P5,PREFERENCE,-0.2,최근 같은 상의·하의
+FALLBACK,PREFERENCE,0,무난한 조합

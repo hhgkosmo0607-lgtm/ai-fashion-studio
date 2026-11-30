@@ -1,0 +1,170 @@
+# Formality modifiers ΔF - docs/style-rules/research/formality-texture-pattern.md T2 (and T6 for denim wash). SR-2.
+# field: which text is searched - material, pattern, details (details + sub-type + shape flags), color (colour names),
+#   denim (sub-type, details, material, colour names; denim garments only - shape-words.csv DENIM).
+#   ":SCOPE" limits a row: TAILORED (shape-words.csv TAILORED), OUTER, TOP, SHOES (the garment's category),
+#   PADDED (a padded outer, shape-words.csv PADDED; these rows add up, see K1 below).
+# One match per field, the longest keyword. A modifier is skipped when its keyword is part of the matched T1 keyword
+# (트위드자켓 already holds the tweed, 후드 already holds the hood).
+# The total is clamped to 1-5 and rounded to 0.25.
+# field wash is not a formality modifier: delta holds the T6 denim wash level D (raw 5 … bleach 1; 0 = black/grey
+# track). T6 gives raw 5 and dark 4; the work unit's grouping put dark at 5 - T6 is followed here.
+field,keyword,delta
+material:TAILORED,린넨,-0.5
+material:TAILORED,리넨,-0.5
+material:TAILORED,linen,-0.5
+material,트위드,-0.5
+material,tweed,-0.5
+material,코듀로이,-0.5
+material,corduroy,-0.5
+# Fleece lowers formality only as the fabric of an outer or top. A fleece or brushed lining (기모 안감) only adds
+# warmth (SR-3 lead correction 3): the lining words are longer, so they match first, at 0.
+material:OUTER,플리스,-1
+material:OUTER,후리스,-1
+material:OUTER,fleece,-1
+material:TOP,플리스,-1
+material:TOP,후리스,-1
+material:TOP,fleece,-1
+material,fleece-lined,0
+material,fleece lined,0
+material,fleece lining,0
+material,brushed-lined,0
+material,brushed lined,0
+material,플리스 안감,0
+material,후리스 안감,0
+material,기모 안감,0
+material,저지,-0.5
+material,jersey,-0.5
+material,나일론,-0.5
+material,nylon,-0.5
+material,고어텍스,-0.5
+material,gore-tex,-0.5
+material,goretex,-0.5
+material,캔버스,-0.5
+material,canvas,-0.5
+material:SHOES,스웨이드,-0.5
+material:SHOES,suede,-0.5
+material:TOP,실크,0.5
+material:TOP,silk,0.5
+material,벨벳,0.5
+material,velvet,0.5
+material,새틴,0.5
+material,satin,0.5
+material,페이턴트,0.5
+material,patent,0.5
+material,에나멜,0.5
+pattern,핀스트라이프,0.25
+pattern,pinstripe,0.25
+pattern,pin stripe,0.25
+pattern,초크,0.25
+pattern,chalk stripe,0.25
+pattern:TAILORED,체크,-0.5
+pattern:TAILORED,check,-0.5
+pattern:TAILORED,plaid,-0.5
+pattern,그래픽,-1
+pattern,graphic,-1
+pattern,로고,-1
+pattern,logo,-1
+pattern,카모,-1
+pattern,camo,-1
+pattern,타이다이,-1
+pattern,tie-dye,-1
+pattern,tie dye,-1
+pattern,하와이안,-1
+pattern,hawaiian,-1
+details,데미지,-1
+details,damage,-1
+details,찢청,-1
+details,distressed,-1
+details,ripped,-1
+details,destroyed,-1
+details,빅로고,-0.5
+details,big logo,-0.5
+details,밴딩,-0.5
+details,elastic waist,-0.5
+details,드로스트링,-0.5
+details,drawstring,-0.5
+details,패치포켓,-0.25
+details,patch pocket,-0.25
+details,후드,-0.5
+details,hood,-0.5
+# "Hoodless" is not a hood: these longer words match before "hood" and "후드" above and lower nothing.
+details,후드 없음,0
+details,후드 없는,0
+details,hoodless,0
+# K1 padding formality (STYLE-RULES §3 K, korean-winter.md, SR-3b): matte, no quilting, hoodless, coat-style or
+# belted reads dressier, gloss and big quilting sportier. Scope PADDED = an outer whose sub-type is padding
+# (shape-words.csv PADDED, SR-3c), so a belted trench is left alone. Unlike the other rows, every PADDED word found
+# counts, added up and held to ±1 (a matte, hoodless, coat-style long padding is +1, not +1.5).
+details:PADDED,무광,0.5
+details:PADDED,matte,0.5
+details:PADDED,퀼팅 없음,0.5
+details:PADDED,퀼팅 없는,0.5
+details:PADDED,no quilting,0.5
+details:PADDED,후드 없음,0.5
+details:PADDED,후드 없는,0.5
+details:PADDED,hoodless,0.5
+details:PADDED,코트형,0.5
+details:PADDED,coat-style,0.5
+details:PADDED,coat style,0.5
+details:PADDED,벨트,0.5
+details:PADDED,belted,0.5
+details:PADDED,광택,-0.5
+details:PADDED,glossy,-0.5
+details:PADDED,shiny,-0.5
+details:PADDED,큰 퀼팅,-0.5
+details:PADDED,large quilting,-0.5
+color,네온,-0.5
+color,neon,-0.5
+color:TAILORED,navy,0.25
+color:TAILORED,네이비,0.25
+color:TAILORED,charcoal,0.25
+color:TAILORED,차콜,0.25
+color:TAILORED,black,0.25
+color:TAILORED,블랙,0.25
+color:TAILORED,검정,0.25
+denim,raw,0
+denim,생지,0
+denim,rigid,0
+denim,dark wash,0
+denim,dark,0
+denim,indigo,0
+denim,진청,0
+denim,black,0
+denim,블랙,0
+denim,흑청,0
+denim,grey,0
+denim,gray,0
+denim,mid wash,-0.5
+denim,mid-wash,-0.5
+denim,medium wash,-0.5
+denim,medium-wash,-0.5
+denim,중청,-0.5
+denim,light wash,-1
+denim,light-wash,-1
+denim,연청,-1
+denim,bleach,-1.5
+denim,ice wash,-1.5
+denim,아이스,-1.5
+wash,raw,5
+wash,생지,5
+wash,rigid,5
+wash,dark wash,4
+wash,dark,4
+wash,indigo,4
+wash,진청,4
+wash,mid wash,3
+wash,mid-wash,3
+wash,medium wash,3
+wash,medium-wash,3
+wash,중청,3
+wash,light wash,2
+wash,light-wash,2
+wash,연청,2
+wash,bleach,1
+wash,ice wash,1
+wash,아이스,1
+wash,black,0
+wash,블랙,0
+wash,흑청,0
+wash,grey,0
+wash,gray,0

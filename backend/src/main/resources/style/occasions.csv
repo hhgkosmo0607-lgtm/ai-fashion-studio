@@ -1,0 +1,13 @@
+# Formality range per occasion (F2) - docs/style-rules/research/formality-texture-pattern.md OCC-01,
+# docs/work-units/SR-3-rule-engine.md. Formality 1 athletic .. 5 formal.
+occasion,min,max
+DAILY,1.5,3.5
+WEEKEND,1.5,3
+DATE,2.5,3.5
+TRAVEL,1.5,3
+OFFICE_BC,3,4
+OFFICE_BUSINESS,4,5
+WEDDING_GUEST,3.5,4.5
+FORMAL,4,5
+FUNERAL,4,5
+LOUNGE,1,2

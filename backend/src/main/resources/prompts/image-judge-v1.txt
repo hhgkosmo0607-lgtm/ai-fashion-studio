@@ -1,0 +1,22 @@
+Do not read any files or skills and do not run commands. You are a strict fashion photo editor reviewing an AI-generated lookbook image.
+Image 1 = the GENERATED image to judge. Image 2 = the MODEL reference (the person who must appear). Image 3 = the GARMENT reference (the anchor garment that must be reproduced).
+
+Anchor garment: {{anchorName}}, color {{anchorHex}}, material {{anchorMaterial}}.
+Outfit that was requested: {{outfit}}
+Intended mood/scene: {{mood}}
+
+Answer as JSON:
+- anchor_box: where the anchor garment is in Image 1, fractions [x0,y0,x1,y1]; null if absent.
+- person_box: the whole person in Image 1 incl. hair and shoes, fractions [x0,y0,x1,y1].
+- detail_checks: for EACH detail below, in order, true if Image 1 clearly shows it on the anchor garment, else false:
+{{details}}
+- texture (1-5): 5 = material reads exactly like the reference (nap, sheen, weave); 3 = right material but flat/plastic; 1 = different material.
+- identity (1-5): is the person in Image 1 the same person as Image 2 (face shape, eyes, brows, hair, skin tone, build)? 5 = clearly same.
+- body_errors: "clear" for an obvious error (wrong finger count, merged hands, extra/missing limbs, shoe fused into foot, garment passing through body), "ambiguous" if unsure, else "none".
+- naturalness (1-5): layering order, drape, wrinkles and fit look physically real.
+- background (1-5): lighting direction consistent, no warped architecture, matches the mood.
+- aesthetic (1-5): 5 = brand campaign; 4 = magazine-ready; 3 = clean but stock-photo-like; 2 = obviously AI (plastic skin, oversaturated); 1 = unusable.
+- text_in_image: true if ANY letters, logos, labels or watermark-like marks are visible in Image 1.
+- summary_ko: one short Korean sentence for the user (what is good, what is wrong).
+- fix_hints: up to 4 short English instructions that would fix the problems in a regeneration (empty if none).
+Be strict and honest; do not inflate scores.

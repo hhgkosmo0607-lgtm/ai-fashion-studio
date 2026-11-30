@@ -1,0 +1,212 @@
+# Style engine numbers - docs/STYLE-RULES.md §1, §3; docs/style-rules/FORMULAS.md §3-4. SR-3.
+# Start values: tune here, not in code. Rule points are in engine-rules.csv; these are weights, caps and the
+# boundaries inside rules. Temperatures are apparent °C (design = morning/evening minimum, max = day maximum).
+key,value
+# S = sum of weight x dimension score (STYLE-RULES §1); without weather the others are scaled to sum to 1
+weight.COLOR,0.30
+weight.SILHOUETTE,0.20
+weight.FORMALITY,0.15
+weight.TEXTILE,0.10
+weight.WEATHER,0.15
+weight.PREFERENCE,0.10
+# dimension score s = clamp(0.5 + points / (2 cap), 0, 1)
+cap.COLOR,20
+cap.SILHOUETTE,20
+cap.FORMALITY,20
+cap.TEXTILE,20
+cap.WEATHER,20
+# 0.50 = an outfit no rule moved passes (SR-3 lead correction 1)
+theta,0.50
+floor,0.3
+# picking (GEN-06..08)
+prune.pair,0.4
+mmr.lambda,0.7
+mmr.tie,0.02
+sim.top,0.4
+sim.bottom,0.3
+sim.shoes,0.15
+sim.outer,0.15
+list.maxTopBottom,1
+list.maxShoesOuter,2
+# colour area = kind x role, then scaled to 1 (color.md P3); a piece of share >= big.area is a big piece
+area.DRESS,0.55
+area.OUTER,0.35
+area.TOP,0.25
+area.TOP.covered,0.12
+area.MID,0.12
+area.BOTTOM,0.30
+area.SHOES,0.07
+area.SCARF,0.04
+role.PRIMARY,0.70
+role.SECONDARY,0.25
+role.ACCENT,0.05
+big.area,0.15
+color.minArea,0.02
+color.familyHue,30
+# body level -> fraction of height from the top (silhouette-proportion.md §0 A)
+level.1,0.30
+level.2,0.38
+level.3,0.44
+level.4,0.48
+level.5,0.53
+level.6,0.62
+level.7,0.68
+level.8,0.73
+level.9,0.78
+level.10,0.86
+level.11,0.95
+level.12,1.00
+# lower volume (silhouette-proportion.md §0 C, D); upper volume is the fit order SLIM 0 .. OVERSIZED 3
+leg.SKINNY,0
+leg.SLIM,1
+leg.TAPERED,1
+leg.STRAIGHT,2
+leg.BOOTCUT,2
+leg.FLARE,2.5
+leg.WIDE,3
+leg.BAGGY,3
+skirt.PENCIL,0
+skirt.STRAIGHT,1
+skirt.A_LINE,2
+skirt.PLEATED,2
+skirt.FLARE,3
+skirt.TIERED,3
+# H bans
+H2.thickMax,4
+H2.outerMax,8
+H2.layerMax,11
+H3.thickOuterDesign,17
+H3.thickOuterMax,22
+H3.heatMax,25
+H4.shortsMax,20
+H4.shortsCoveredMin,9
+H4.shortLength,7
+H4.shortSleeveDesign,16
+H4.linenMax,15
+H5.rain,60
+H6.swing,10
+H7.fitGap,2
+H8.peek,1
+H9.gap,3
+H9.exceptionGap,2
+H10.patterns,4
+H11.days,14
+# SR-3b: H13 open shoes at or below (design °C), H14 white/ivory/cream share of the area for a wedding guest
+H13.openShoes,10
+H14.white,0.40
+# C colour
+C2.dl,10
+C3.near,60
+C3.far,95
+C4.band,12
+C5.high,20
+C5.mid,12
+C5.low,8
+C6.deMin,3
+C6.deMax,10
+C6.dlMax,8
+C7.chroma,50
+C7.hue,40
+C8.min,150
+C8.max,210
+C8.area,0.20
+C9.low,0.30
+C9.high,0.50
+C10.dl,8
+C11.de,10
+C12.de,12
+N7.min,0.60
+N7.max,0.75
+N8.same,3
+N8.formality,3.5
+# S silhouette (SIL-08 zones for S4)
+S1.gap,2
+S3.wide,3
+S3.longTop,5
+S4.lowMin,0.34
+S4.lowMax,0.42
+S4.badMin,0.46
+S4.badMax,0.55
+S4.highMin,0.58
+S4.highMax,0.67
+S5.top,2
+S5.bottom,11
+S6.peek,2
+S8.long,12
+S9.crop,2
+S10.short,4
+N4.short,4
+N4.long,8
+# F formality
+F1.t1,1
+F1.t2,1.5
+F1.t3,2
+F2.step,0.5
+F2.overFactor,0.6
+F3.t1,1
+F3.t2,2
+F5.share,0.2
+F5.colorFactor,0.5
+# T textile
+T2.gap,3
+T8.sheen,3
+# W weather (weather.md WX-03..26)
+W2.base,0.04
+W2.tolerance,0.10
+W2.step,0.15
+W2.coldFactor,1.3
+W2.hotFactor,1.3
+W2.split,20
+W3.min,12
+W3.max,16
+W4.min,7
+W4.layerMin,5
+W4.layerMax,16
+W4.layerSwing,8
+W5.rain,60
+W5.mm,1
+W5.possible,30
+W5.half,0.5
+W5.lightL,80
+W5.longLevel,12
+W5.cropMin,8
+W5.cropMax,11
+W5.fabricWeight,1.5
+W5.shellMax,22
+W6.cold,4
+N9.ankle,11
+N11.heat,28
+# B, K (STYLE-RULES §3 B, K; SR-3b). B1: both big pieces over this chroma (C*) and closer than this lightness step.
+B1.chroma,60
+B1.dl,15
+B4.logos,2
+# B6 open shoes cost points up to this design °C (colder is H13)
+B6.cool,14
+# B8 slim trousers at least this formal are suit trousers (formality.csv: suit trousers, slacks 4)
+B8.dressTrousers,4
+K3.cold,-5
+# L (SR-10). L1-L3: the outfit (L3: the trousers) at least this formal is the formal case (LTH-01, LTH-04).
+L1.formality,3.5
+L2.formality,3.5
+L3.formality,3.5
+# L3 ankle boots darker than this L* show white socks
+L3.darkL,40
+# L4 trousers at this body level reach the floor
+L4.long,12
+# L5 body level of the boot shaft's top (8 knee, 11 ankle), and the bare-leg levels between skirt and boot
+L5.top.ANKLE,11
+L5.top.MID_CALF,10
+L5.top.KNEE,9
+L5.top.OVER_KNEE,7
+L5.gap,3
+L9.count,3
+# P preference and history (wardrobe-gen-var-buy.md VAR-01..05)
+P2.wear,0.5
+P3.topDays,2
+P3.bottomDays,1
+P3.factor,0.5
+P3.tau,3
+P4.days,30
+P4.lessRatio,0.5
+P4.cap,0.15
+P5.days,7

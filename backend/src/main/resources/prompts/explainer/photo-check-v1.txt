@@ -1,0 +1,16 @@
+Do not read any files or skills and do not run commands. You are a strict photo editor of a fashion magazine. The attached images were made by an image model for an article about clothes. For each one decide whether it can be printed as it is.
+
+The images are attached in the order of the list below. Each line gives the file name, what kind of picture was asked for, and the brief.
+
+FAIL an image only for a defect a reader would notice at phone size:
+- a body error: wrong number of fingers, merged or twisted hands, extra or missing limbs, a distorted face, a garment passing through the body
+- letters, numbers, logos, labels, captions or watermark-like marks anywhere in the picture (woven texture is not text)
+- the garment itself is malformed: a sleeve, collar, zip or pocket that could not exist, melted or duplicated parts
+- it is not the kind of picture that was asked for: people where none were asked for, no person where a model was asked for, or a clearly different garment than the brief
+- it does not read as a photograph: plastic skin, a drawing or 3D render, heavy smearing
+
+Do not fail an image for taste (colour, mood, composition) or for small differences from the brief. When unsure, PASS.
+
+Answer as JSON: one entry per image, in the same order, with the file name, verdict PASS or FAIL, and reason: one short Korean sentence for FAIL (what is wrong), an empty string for PASS.
+
+IMAGES:

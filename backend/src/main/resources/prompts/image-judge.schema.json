@@ -1,0 +1,18 @@
+{
+  "type": "object", "additionalProperties": false,
+  "required": ["anchor_box", "person_box", "detail_checks", "texture", "identity", "body_errors", "naturalness", "background", "aesthetic", "text_in_image", "summary_ko", "fix_hints"],
+  "properties": {
+    "anchor_box": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+    "person_box": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+    "detail_checks": {"type": "array", "items": {"type": "boolean"}},
+    "texture": {"type": "number", "minimum": 1, "maximum": 5},
+    "identity": {"type": "number", "minimum": 1, "maximum": 5},
+    "body_errors": {"type": "string", "enum": ["none", "ambiguous", "clear"]},
+    "naturalness": {"type": "number", "minimum": 1, "maximum": 5},
+    "background": {"type": "number", "minimum": 1, "maximum": 5},
+    "aesthetic": {"type": "number", "minimum": 1, "maximum": 5},
+    "text_in_image": {"type": "boolean"},
+    "summary_ko": {"type": "string"},
+    "fix_hints": {"type": "array", "items": {"type": "string"}, "maxItems": 4}
+  }
+}

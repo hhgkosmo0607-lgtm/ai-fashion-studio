@@ -1,0 +1,9 @@
+Use your built-in image generation tool to create one new image. Save it in the current working directory as {fileName}. Do not do anything else.
+
+{shot}
+Editorial fashion photography for a magazine: true-to-life color and texture, natural soft light, calm and uncluttered. Vertical 2:3. No text, letters, logos, labels, watermarks or brand marks anywhere. {people}
+
+BRIEF:
+{briefEn}
+
+When finished, reply with one line: SAVED: <absolute path of {fileName}>

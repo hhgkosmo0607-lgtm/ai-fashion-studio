@@ -1,0 +1,28 @@
+/* phones: one swipe row; wide screens: the whole carousel as a grid */
+.grid { display: flex; gap: var(--space-2); overflow-x: auto; scroll-snap-type: x mandatory; margin: var(--space-3) 0; }
+.thumb { position: relative; flex: 0 0 78%; padding: 0; border: 0; background: none; cursor: zoom-in; scroll-snap-align: center; }
+.thumb img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; }
+.number { position: absolute; left: 8px; top: 8px; min-width: 24px; padding: 2px 6px; border-radius: 999px; background: rgb(0 0 0 / 55%); color: #fff; font-size: 12px; }
+@media (min-width: 900px) {
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); overflow: visible; }
+  .thumb:hover img { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+}
+
+.backdrop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgb(20 14 10 / 92%); }
+.viewer { display: flex; flex-direction: column; align-items: center; gap: 12px; width: 100%; height: 100dvh; padding: 12px; box-sizing: border-box; }
+.top { display: flex; align-items: center; gap: 16px; width: min(100%, 900px); color: #fff; font-size: 15px; }
+.top span { margin-right: auto; }
+.save { color: #fff; font-size: 14px; border: 1px solid rgb(255 255 255 / 40%); border-radius: 8px; padding: 8px 12px; text-decoration: none; }
+.close { width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgb(255 255 255 / 12%); color: #fff; font-size: 18px; cursor: pointer; }
+.stage { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; width: 100%; }
+.large { display: block; max-width: min(100%, 880px); max-height: 100%; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 6px; }
+.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 88px; border: 0; border-radius: 10px;
+  background: rgb(255 255 255 / 14%); color: #fff; font-size: 44px; line-height: 1; cursor: pointer; }
+.arrow:hover { background: rgb(255 255 255 / 26%); }
+.left { left: max(8px, calc(50% - 520px)); }
+.right { right: max(8px, calc(50% - 520px)); }
+.strip { display: flex; gap: 6px; overflow-x: auto; max-width: min(100%, 900px); padding-bottom: 4px; }
+.mini { flex: 0 0 56px; padding: 0; border: 2px solid transparent; border-radius: 4px; background: none; cursor: pointer; opacity: .55; }
+.mini img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
+.mini.active { border-color: #fff; opacity: 1; }
+@media (max-width: 600px) { .arrow { display: none; } }

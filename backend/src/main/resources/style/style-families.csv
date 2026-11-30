@@ -1,0 +1,136 @@
+# Style families (multi-label) - docs/style-rules/research/formality-texture-pattern.md T5 (Musinsa style tags,
+# Kiapour et al. Hipster Wars). SR-2. Korean words are T5's; English ones are the same words as the analysis writes them.
+# Every keyword found counts (not only the longest): a style keyword adds 1.0 to its family, the sub-type 0.6 (STY-01),
+# each family at most once per text.
+keyword,family
+미니멀,MINIMAL
+minimal,MINIMAL
+베이직,MINIMAL
+basic,MINIMAL
+모노톤,MINIMAL
+monotone,MINIMAL
+놈코어,MINIMAL
+normcore,MINIMAL
+클래식,CLASSIC
+classic,CLASSIC
+댄디,CLASSIC
+dandy,CLASSIC
+테일러드,CLASSIC
+tailored,CLASSIC
+수트,CLASSIC
+suit,CLASSIC
+블레이저,CLASSIC
+blazer,CLASSIC
+슬랙스,CLASSIC
+slacks,CLASSIC
+로퍼,CLASSIC
+loafer,CLASSIC
+프레피,PREPPY
+preppy,PREPPY
+아이비,PREPPY
+ivy,PREPPY
+ocbd,PREPPY
+럭비,PREPPY
+rugby,PREPPY
+케이블니트,PREPPY
+cable knit,PREPPY
+cable-knit,PREPPY
+치노,PREPPY
+chino,PREPPY
+페니로퍼,PREPPY
+penny loafer,PREPPY
+스트릿,STREET
+street,STREET
+그래픽,STREET
+graphic,STREET
+오버핏,STREET
+oversized,STREET
+후드,STREET
+hoodie,STREET
+카고,STREET
+cargo,STREET
+청키스니커즈,STREET
+chunky sneaker,STREET
+볼캡,STREET
+ball cap,STREET
+baseball cap,STREET
+스포티,SPORTY
+sporty,SPORTY
+애슬레저,SPORTY
+athleisure,SPORTY
+트랙,SPORTY
+track,SPORTY
+조거,SPORTY
+jogger,SPORTY
+러닝화,SPORTY
+running,SPORTY
+워크웨어,WORKWEAR
+workwear,WORKWEAR
+아메카지,WORKWEAR
+amekaji,WORKWEAR
+초어,WORKWEAR
+chore,WORKWEAR
+카펜터,WORKWEAR
+carpenter,WORKWEAR
+데님,WORKWEAR
+denim,WORKWEAR
+워크부츠,WORKWEAR
+work boot,WORKWEAR
+플란넬,WORKWEAR
+flannel,WORKWEAR
+고프코어,OUTDOOR
+gorpcore,OUTDOOR
+바람막이,OUTDOOR
+windbreaker,OUTDOOR
+플리스,OUTDOOR
+fleece,OUTDOOR
+고어텍스,OUTDOOR
+gore-tex,OUTDOOR
+시티보이,CITYBOY
+cityboy,CITYBOY
+city boy,CITYBOY
+와이드,CITYBOY
+wide,CITYBOY
+릴랙스드,CITYBOY
+relaxed,CITYBOY
+오버셔츠,CITYBOY
+overshirt,CITYBOY
+러플,ROMANTIC
+ruffle,ROMANTIC
+레이스,ROMANTIC
+lace,ROMANTIC
+플로럴,ROMANTIC
+floral,ROMANTIC
+블라우스,ROMANTIC
+blouse,ROMANTIC
+슬립원피스,ROMANTIC
+슬립 원피스,ROMANTIC
+슬립스커트,ROMANTIC
+slip dress,ROMANTIC
+slip skirt,ROMANTIC
+보헤미안,BOHO
+boho,BOHO
+bohemian,BOHO
+프린지,BOHO
+fringe,BOHO
+페이즐리,BOHO
+paisley,BOHO
+맥시,BOHO
+maxi,BOHO
+레더 라이더,ROCK
+라이더,ROCK
+rider,ROCK
+biker,ROCK
+컴뱃부츠,ROCK
+combat boot,ROCK
+스터드,ROCK
+stud,ROCK
+락시크,ROCK
+rock chic,ROCK
+그런지,ROCK
+grunge,ROCK
+빈티지,VINTAGE
+vintage,VINTAGE
+레트로,VINTAGE
+retro,VINTAGE
+y2k,VINTAGE

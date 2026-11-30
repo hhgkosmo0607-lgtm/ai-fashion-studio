@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["is_size_chart", "unit", "columns", "rows", "unreadable", "confidence"],
+  "properties": {
+    "is_size_chart": {"type": "boolean"},
+    "unit": {"type": "string", "enum": ["CM", "INCH"]},
+    "columns": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["header", "measurement", "basis"],
+      "properties": {
+        "header": {"type": "string"},
+        "measurement": {"type": "string", "enum": ["LENGTH", "SHOULDER", "CHEST", "SLEEVE", "WAIST", "HIP", "RISE", "THIGH", "HEM", "INSEAM", "IGNORE"]},
+        "basis": {"type": "string", "enum": ["HALF", "FULL", "NOT_WIDTH"]}
+      }}},
+    "rows": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["label", "values"],
+      "properties": {
+        "label": {"type": "string"},
+        "values": {"type": "array", "items": {"type": ["number", "null"]}}
+      }}},
+    "unreadable": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"type": "number"}
+  }
+}

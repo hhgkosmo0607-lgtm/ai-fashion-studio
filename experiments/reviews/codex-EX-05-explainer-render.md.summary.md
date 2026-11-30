@@ -1,0 +1,5 @@
+Implemented EX-05 in the scoped export files: V13 owner migration, explainer slide composition and API routes, diagrams, templates, and tests. Existing lookbook constructors and export paths remain supported.
+
+**Checks:** All main and test Java sources compiled with Java 25 using cached dependencies. Sixteen directly run export tests passed; `git diff --check` passed. The required Gradle `--offline` command could not start because the sandbox blocked Gradle’s file-lock socket. The Chromium render test stalled in the sandbox, so its gate result remains for reviewer verification.
+
+**Remaining issue:** The existing `ReelTimeline` requires exactly nine scenes. An approved manuscript that composes to three through eight distinct scenes will pass the new slide count check but cannot complete video encoding. I left `ReelTimeline` unchanged because it is outside the work unit’s listed files.

@@ -1,0 +1,81 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.saved {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.warnings {
+  margin: var(--space-1) 0;
+  padding-left: 18px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: center;
+}
+
+.table th,
+.table td {
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--color-line);
+  white-space: nowrap;
+}
+
+.table th {
+  color: var(--color-ink-muted);
+  font-weight: 500;
+}
+
+.table input {
+  width: 52px;
+  min-height: 32px;
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.owned td {
+  background: #efe6da;
+  font-weight: 600;
+}
+
+.hint {
+  margin: var(--space-1) 0 0;
+  color: var(--color-ink-muted);
+  font-size: 12px;
+}
+
+.upload {
+  display: flex;
+  flex-direction: column;
+}
+
+.file {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}

@@ -1,0 +1,16 @@
+Translate this Korean Instagram carousel manuscript into Simplified Chinese (zh-CN) for Xiaohongshu (小红书). Output JSON matching the schema: the SAME manuscript with only the words translated.
+
+Do not change the structure:
+- Keep every id, position, type, sentence id and sentence kind, the genre, every labelEn, every photo object, every diagram kind and weavePreset, and the number of slides, sentences, columns, rows, cells and steps exactly as they are.
+- Keep "topic" and "titleEn" as they are. Put the Chinese title in "titleKo" (the field name stays).
+- In SWATCH diagrams keep the row label (English color name) and the first cell (hex) unchanged; translate only the second cell.
+- In TIMELINE diagrams keep the step label (year) unchanged; translate the detail.
+
+Voice:
+- Xiaohongshu note style: short phrases a Chinese fashion blogger would write, natural mainland wording, not a word-for-word translation. Noun phrases like the Korean, no sentence-final "了/的呢" padding, no emoji.
+- Keep the same meaning and the same caution (words like "대개", "일부", "라벨 확인" must stay as "通常", "部分", "先看洗标"). Do not add facts.
+- Use the terms Chinese readers know: 飞行夹克, 牛仔夹克, 卡其裤, 工装靴, 美式休闲(阿美咔叽), 斜纹, 人字纹, 麂皮. Keep model codes and English terms in Latin letters (MA-1, B-15, Amekaji).
+- Lines stay as short as the Korean ones: a title at most 12 Chinese characters, a line at most 24.
+- caption: translate the lines, then one blank line, then 8-12 hashtags Chinese readers search for (e.g. #穿搭 #男生穿搭 #美式复古 #牛仔夹克), written as #标签 with spaces between.
+
+MANUSCRIPT:

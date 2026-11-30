@@ -1,0 +1,1 @@
+실패 원인은 `mobile/src/constants/theme.ts`의 CSS import가 TypeScript에서 해석되지 않는 것입니다. 이 파일은 CL-8의 허용 범위 밖이라 수정하지 않고 멈췄습니다. CL-8 파일에는 추가 변경을 하지 않았습니다.

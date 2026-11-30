@@ -1,0 +1,7 @@
+Do not read any files or skills and do not run commands. Look at the attached image and analyse the main fashion garment for a styling app.
+- bbox values are fractions of image width/height: [x0, y0, x1, y1], 0..1.
+- Mark the single most prominent garment as is_primary. List every visible human face in faces_detected (empty if none).
+- colors: 1-3 colors of the PRIMARY garment only, hex as #RRGGBB, Korean names natural for fashion (e.g. 초콜릿 브라운).
+- details: concrete construction details a tailor would check (collar type, closure and button count, sleeve type, pockets, seams, cuffs, belt...). Be precise; do not guess details you cannot see.
+- visible_text: any brand or text visible, else "".
+Answer only with the JSON object.

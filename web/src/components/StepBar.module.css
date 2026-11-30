@@ -1,0 +1,38 @@
+.bar {
+  display: flex;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.bar li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-ink-muted);
+  font-size: 11px;
+}
+
+.dot {
+  width: 100%;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--color-line);
+}
+
+.done .dot,
+.current .dot {
+  background: var(--color-accent);
+}
+
+.current {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.label {
+  white-space: nowrap;
+}

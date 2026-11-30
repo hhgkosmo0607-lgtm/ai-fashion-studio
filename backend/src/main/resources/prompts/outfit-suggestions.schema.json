@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["outfits"],
+  "properties": {
+    "outfits": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["position", "title_ko", "title_en", "concept", "model_slot", "items", "palette", "rationale"],
+        "properties": {
+          "position": {"type": "integer", "minimum": 1, "maximum": 6},
+          "title_ko": {"type": "string"},
+          "title_en": {"type": "string"},
+          "concept": {"type": "string"},
+          "model_slot": {"type": "string", "enum": ["PRIMARY", "SECONDARY"]},
+          "rationale": {"type": "string"},
+          "palette": {"type": "array", "minItems": 2, "maxItems": 4, "items": {
+            "type": "object", "additionalProperties": false, "required": ["name_ko", "name_en", "hex"],
+            "properties": {"name_ko": {"type": "string"}, "name_en": {"type": "string"}, "hex": {"type": "string"}}}},
+          "items": {"type": "array", "minItems": 3, "maxItems": 7, "items": {
+            "type": "object", "additionalProperties": false, "required": ["slot", "garment_id", "suggestion"],
+            "properties": {
+              "slot": {"type": "string", "enum": ["OUTER", "TOP", "MID_LAYER", "BOTTOM", "DRESS", "SHOES", "BAG", "ACCESSORY", "SCARF", "EYEWEAR"]},
+              "garment_id": {"type": ["string", "null"]},
+              "suggestion": {"anyOf": [{"type": "null"}, {
+                "type": "object", "additionalProperties": false,
+                "required": ["description_ko", "description_en", "color_name_ko", "hex", "material"],
+                "properties": {"description_ko": {"type": "string"}, "description_en": {"type": "string"},
+                  "color_name_ko": {"type": "string"}, "hex": {"type": "string"}, "material": {"type": "string"}}}]}
+            }}}
+        }
+      }
+    }
+  }
+}
